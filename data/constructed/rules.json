@@ -1,0 +1,733 @@
+{
+ "about": "Medication rules of made-up protocols. Each rule was drawn from a grammar and its criterion_text was then written from its clauses by code (conmed/constructed.py), one sentence for each clause. Same format as curated_rules.json.",
+ "trials": [
+  {
+   "nct": "MADE-01",
+   "set": "constructed",
+   "avoid_classes": [],
+   "avoid_ingredients": [],
+   "include_ingredients": [
+    "clarithromycin",
+    "azithromycin",
+    "rifampin",
+    "amoxicillin",
+    "cephalexin",
+    "nitrofurantoin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "mupirocin",
+    "itraconazole",
+    "ketoconazole",
+    "voriconazole",
+    "fluconazole",
+    "valacyclovir",
+    "entecavir"
+   ],
+   "note": "",
+   "rules": [
+    {
+     "criterion": "E6",
+     "label": "probiotics; vitamins and minerals allowed",
+     "family": "probiotics",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "probiotic"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "Current use of probiotics."
+      },
+      {
+       "match": {
+        "classes_any": [
+         "vitamin_or_mineral"
+        ]
+       },
+       "outcome": "allowed",
+       "why": "Vitamin and mineral supplements are allowed."
+      }
+     ],
+     "look_alikes": [
+      "melatonin (oral)"
+     ],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-01-E6",
+     "criterion_text": "Current use of probiotics. Vitamin and mineral supplements are allowed."
+    },
+    {
+     "criterion": "E3",
+     "label": "oral anticoagulants; low molecular weight heparins allowed",
+     "family": "anticoagulants",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "vitamin_k_antagonist",
+         "factor_xa_inhibitor",
+         "direct_thrombin_inhibitor"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "Current use of vitamin K antagonists, factor Xa inhibitors or direct thrombin inhibitors."
+      },
+      {
+       "match": {
+        "classes_any": [
+         "low_molecular_weight_heparin"
+        ]
+       },
+       "outcome": "allowed",
+       "why": "Low molecular weight heparins are allowed."
+      }
+     ],
+     "look_alikes": [
+      "aspirin (oral)"
+     ],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-01-E3",
+     "criterion_text": "Current use of vitamin K antagonists, factor Xa inhibitors or direct thrombin inhibitors. Low molecular weight heparins are allowed."
+    }
+   ],
+   "title": "Constructed protocol 01, made up for this study",
+   "n_criteria": 14,
+   "sex": "ALL"
+  },
+  {
+   "nct": "MADE-02",
+   "set": "constructed",
+   "avoid_classes": [],
+   "avoid_ingredients": [],
+   "include_ingredients": [
+    "clarithromycin",
+    "azithromycin",
+    "rifampin",
+    "amoxicillin",
+    "cephalexin",
+    "nitrofurantoin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "mupirocin",
+    "itraconazole",
+    "ketoconazole",
+    "voriconazole",
+    "fluconazole",
+    "valacyclovir",
+    "entecavir"
+   ],
+   "note": "",
+   "rules": [
+    {
+     "criterion": "E5",
+     "label": "glucocorticoids above 15 mg of prednisone a day; at or under it, the medical monitor decides",
+     "family": "steroid limit",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "outcome": "prohibited",
+       "when": {
+        "pred_eq_gt": 15
+       },
+       "why": "Current use of glucocorticoids taken by mouth or by injection at more than 15 mg of prednisone a day (or the equivalent dose of another glucocorticoid)."
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "outcome": "review",
+       "when": {
+        "pred_eq_lte": 15
+       },
+       "why": "Glucocorticoids taken by mouth or by injection at 15 mg of prednisone a day or less (or the equivalent dose of another glucocorticoid) are allowed only with the approval of the medical monitor."
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "Glucocorticoids that are inhaled, sprayed into the nose, applied to the skin or injected into a joint are allowed."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-02-E5",
+     "criterion_text": "Current use of glucocorticoids taken by mouth or by injection at more than 15 mg of prednisone a day (or the equivalent dose of another glucocorticoid). Glucocorticoids taken by mouth or by injection at 15 mg of prednisone a day or less (or the equivalent dose of another glucocorticoid) are allowed only with the approval of the medical monitor. Glucocorticoids that are inhaled, sprayed into the nose, applied to the skin or injected into a joint are allowed."
+    },
+    {
+     "criterion": "E7",
+     "label": "proton pump inhibitors; H2 blockers allowed",
+     "family": "acid reducers",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "proton_pump_inhibitor"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "Current use of proton pump inhibitors."
+      },
+      {
+       "match": {
+        "classes_any": [
+         "h2_blocker"
+        ]
+       },
+       "outcome": "allowed",
+       "why": "H2 blockers are allowed."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-02-E7",
+     "criterion_text": "Current use of proton pump inhibitors. H2 blockers are allowed."
+    }
+   ],
+   "title": "Constructed protocol 02, made up for this study",
+   "n_criteria": 15,
+   "sex": "ALL"
+  },
+  {
+   "nct": "MADE-03",
+   "set": "constructed",
+   "avoid_classes": [],
+   "avoid_ingredients": [],
+   "include_ingredients": [
+    "clarithromycin",
+    "azithromycin",
+    "rifampin",
+    "amoxicillin",
+    "cephalexin",
+    "nitrofurantoin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "mupirocin",
+    "itraconazole",
+    "ketoconazole",
+    "voriconazole",
+    "fluconazole",
+    "valacyclovir",
+    "entecavir"
+   ],
+   "note": "",
+   "rules": [
+    {
+     "criterion": "E3",
+     "label": "strong CYP3A inhibitors",
+     "family": "CYP3A inhibitors",
+     "clauses": [
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "CYP3A",
+          "role": "inhibitor",
+          "strengths": [
+           "strong"
+          ]
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "Current use of medications that FDA's table of examples lists as strong inhibitors of CYP3A."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-03-E3",
+     "criterion_text": "Current use of medications that FDA's table of examples lists as strong inhibitors of CYP3A."
+    },
+    {
+     "criterion": "E4",
+     "label": "herbal supplements within 21 days",
+     "family": "herbals",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "herbal_supplement"
+        ]
+       },
+       "outcome": "prohibited",
+       "when": {
+        "within_days": 21
+       },
+       "why": "Use of herbal supplements in the 21 days before the first dose of study treatment."
+      }
+     ],
+     "look_alikes": [
+      "omega-3 fatty acids (oral)",
+      "melatonin (oral)",
+      "cholecalciferol (oral)"
+     ],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-03-E4",
+     "criterion_text": "Use of herbal supplements in the 21 days before the first dose of study treatment."
+    }
+   ],
+   "title": "Constructed protocol 03, made up for this study",
+   "n_criteria": 15,
+   "sex": "ALL"
+  },
+  {
+   "nct": "MADE-04",
+   "set": "constructed",
+   "avoid_classes": [],
+   "avoid_ingredients": [],
+   "include_ingredients": [
+    "clarithromycin",
+    "azithromycin",
+    "rifampin",
+    "amoxicillin",
+    "cephalexin",
+    "nitrofurantoin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "mupirocin",
+    "itraconazole",
+    "ketoconazole",
+    "voriconazole",
+    "fluconazole",
+    "valacyclovir",
+    "entecavir"
+   ],
+   "note": "",
+   "rules": [
+    {
+     "criterion": "E6",
+     "label": "BCRP inhibitors",
+     "family": "transporters",
+     "clauses": [
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "BCRP",
+          "role": "inhibitor"
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "Current use of medications that FDA's table of examples lists as inhibitors of BCRP."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-04-E6",
+     "criterion_text": "Current use of medications that FDA's table of examples lists as inhibitors of BCRP."
+    },
+    {
+     "criterion": "E2",
+     "label": "G-CSF within 14 days; erythropoiesis-stimulating agents allowed",
+     "family": "growth factors",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "g_csf"
+        ]
+       },
+       "outcome": "prohibited",
+       "when": {
+        "within_days": 14
+       },
+       "why": "Use of granulocyte colony-stimulating factors (G-CSF) in the 14 days before the first dose of study treatment."
+      },
+      {
+       "match": {
+        "classes_any": [
+         "erythropoiesis_stimulating_agent"
+        ]
+       },
+       "outcome": "allowed",
+       "why": "Erythropoiesis-stimulating agents are allowed."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-04-E2",
+     "criterion_text": "Use of granulocyte colony-stimulating factors (G-CSF) in the 14 days before the first dose of study treatment. Erythropoiesis-stimulating agents are allowed."
+    }
+   ],
+   "title": "Constructed protocol 04, made up for this study",
+   "n_criteria": 17,
+   "sex": "ALL"
+  },
+  {
+   "nct": "MADE-05",
+   "set": "constructed",
+   "avoid_classes": [],
+   "avoid_ingredients": [],
+   "include_ingredients": [
+    "clarithromycin",
+    "azithromycin",
+    "rifampin",
+    "amoxicillin",
+    "cephalexin",
+    "nitrofurantoin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "mupirocin",
+    "itraconazole",
+    "ketoconazole",
+    "voriconazole",
+    "fluconazole",
+    "valacyclovir",
+    "entecavir"
+   ],
+   "note": "",
+   "rules": [
+    {
+     "criterion": "E3",
+     "label": "warfarin above 1 mg a day",
+     "family": "warfarin dose",
+     "clauses": [
+      {
+       "match": {
+        "ingredients_any": [
+         "warfarin"
+        ]
+       },
+       "outcome": "prohibited",
+       "when": {
+        "daily_dose_gt": 1
+       },
+       "why": "Current use of warfarin at more than 1 mg a day."
+      },
+      {
+       "match": {
+        "ingredients_any": [
+         "warfarin"
+        ]
+       },
+       "outcome": "allowed",
+       "when": {
+        "daily_dose_lte": 1
+       },
+       "why": "Warfarin at 1 mg a day or less is allowed."
+      }
+     ],
+     "look_alikes": [
+      "apixaban (oral)",
+      "aspirin (oral)"
+     ],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-05-E3",
+     "criterion_text": "Current use of warfarin at more than 1 mg a day. Warfarin at 1 mg a day or less is allowed."
+    },
+    {
+     "criterion": "E8",
+     "label": "immunosuppressants other than glucocorticoids within 14 days",
+     "family": "immunosuppressants",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "immunosuppressant"
+        ]
+       },
+       "outcome": "prohibited",
+       "when": {
+        "within_days": 14
+       },
+       "why": "Use of immunosuppressive medications other than glucocorticoids in the 14 days before the first dose of study treatment."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-05-E8",
+     "criterion_text": "Use of immunosuppressive medications other than glucocorticoids in the 14 days before the first dose of study treatment."
+    }
+   ],
+   "title": "Constructed protocol 05, made up for this study",
+   "n_criteria": 16,
+   "sex": "ALL"
+  },
+  {
+   "nct": "MADE-06",
+   "set": "constructed",
+   "avoid_classes": [],
+   "avoid_ingredients": [],
+   "include_ingredients": [
+    "clarithromycin",
+    "azithromycin",
+    "rifampin",
+    "amoxicillin",
+    "cephalexin",
+    "nitrofurantoin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "mupirocin",
+    "itraconazole",
+    "ketoconazole",
+    "voriconazole",
+    "fluconazole",
+    "valacyclovir",
+    "entecavir"
+   ],
+   "note": "",
+   "rules": [
+    {
+     "criterion": "E6",
+     "label": "strong CYP3A inducers",
+     "family": "CYP3A inducers",
+     "clauses": [
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "CYP3A",
+          "role": "inducer",
+          "strengths": [
+           "strong"
+          ]
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "Current use of medications that FDA's table of examples lists as strong inducers of CYP3A."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-06-E6",
+     "criterion_text": "Current use of medications that FDA's table of examples lists as strong inducers of CYP3A."
+    },
+    {
+     "criterion": "E5",
+     "label": "antibiotics by mouth or injection within 10 days",
+     "family": "antibiotics",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "antibiotic"
+        ],
+        "systemic": true
+       },
+       "outcome": "prohibited",
+       "when": {
+        "within_days": 10
+       },
+       "why": "Use of antibiotics taken by mouth or by injection in the 10 days before the first dose of study treatment."
+      },
+      {
+       "match": {
+        "classes_any": [
+         "antibiotic"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "Antibiotics that are inhaled, sprayed into the nose, applied to the skin or injected into a joint are allowed."
+      }
+     ],
+     "look_alikes": [
+      "valacyclovir (oral)"
+     ],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-06-E5",
+     "criterion_text": "Use of antibiotics taken by mouth or by injection in the 10 days before the first dose of study treatment. Antibiotics that are inhaled, sprayed into the nose, applied to the skin or injected into a joint are allowed."
+    }
+   ],
+   "title": "Constructed protocol 06, made up for this study",
+   "n_criteria": 16,
+   "sex": "ALL"
+  },
+  {
+   "nct": "MADE-07",
+   "set": "constructed",
+   "avoid_classes": [],
+   "avoid_ingredients": [],
+   "include_ingredients": [
+    "clarithromycin",
+    "azithromycin",
+    "rifampin",
+    "amoxicillin",
+    "cephalexin",
+    "nitrofurantoin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "mupirocin",
+    "itraconazole",
+    "ketoconazole",
+    "voriconazole",
+    "fluconazole",
+    "valacyclovir",
+    "entecavir"
+   ],
+   "note": "",
+   "rules": [
+    {
+     "criterion": "E9",
+     "label": "glucocorticoids above 5 mg of prednisone a day for more than 14 days",
+     "family": "steroid duration",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "outcome": "prohibited",
+       "when": {
+        "pred_eq_gt": 5,
+        "duration_gt_days": 14
+       },
+       "why": "Current use of glucocorticoids taken by mouth or by injection at more than 5 mg of prednisone a day (or the equivalent dose of another glucocorticoid) for more than 14 days."
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "Glucocorticoids that are inhaled, sprayed into the nose, applied to the skin or injected into a joint are allowed."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-07-E9",
+     "criterion_text": "Current use of glucocorticoids taken by mouth or by injection at more than 5 mg of prednisone a day (or the equivalent dose of another glucocorticoid) for more than 14 days. Glucocorticoids that are inhaled, sprayed into the nose, applied to the skin or injected into a joint are allowed."
+    },
+    {
+     "criterion": "E1",
+     "label": "live vaccines within 60 days",
+     "family": "live vaccines",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "outcome": "prohibited",
+       "when": {
+        "within_days": 60
+       },
+       "why": "Use of live vaccines in the 60 days before the first dose of study treatment."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-07-E1",
+     "criterion_text": "Use of live vaccines in the 60 days before the first dose of study treatment."
+    }
+   ],
+   "title": "Constructed protocol 07, made up for this study",
+   "n_criteria": 18,
+   "sex": "ALL"
+  },
+  {
+   "nct": "MADE-08",
+   "set": "constructed",
+   "avoid_classes": [],
+   "avoid_ingredients": [],
+   "include_ingredients": [
+    "clarithromycin",
+    "azithromycin",
+    "rifampin",
+    "amoxicillin",
+    "cephalexin",
+    "nitrofurantoin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "mupirocin",
+    "itraconazole",
+    "ketoconazole",
+    "voriconazole",
+    "fluconazole",
+    "valacyclovir",
+    "entecavir"
+   ],
+   "note": "",
+   "rules": [
+    {
+     "criterion": "E7",
+     "label": "any vaccine within 7 days",
+     "family": "any vaccine",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "vaccine"
+        ]
+       },
+       "outcome": "prohibited",
+       "when": {
+        "within_days": 7
+       },
+       "why": "Use of vaccines of any kind in the 7 days before the first dose of study treatment."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-08-E7",
+     "criterion_text": "Use of vaccines of any kind in the 7 days before the first dose of study treatment."
+    },
+    {
+     "criterion": "E5",
+     "label": "aspirin above 100 mg a day; P2Y12 inhibitors",
+     "family": "antiplatelets",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "p2y12_inhibitor"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "Current use of P2Y12 inhibitors."
+      },
+      {
+       "match": {
+        "ingredients_any": [
+         "aspirin"
+        ]
+       },
+       "outcome": "prohibited",
+       "when": {
+        "daily_dose_gt": 100
+       },
+       "why": "Current use of aspirin at more than 100 mg a day."
+      },
+      {
+       "match": {
+        "ingredients_any": [
+         "aspirin"
+        ]
+       },
+       "outcome": "allowed",
+       "when": {
+        "daily_dose_lte": 100
+       },
+       "why": "Aspirin at 100 mg a day or less is allowed."
+      }
+     ],
+     "look_alikes": [],
+     "missing_only_if_decisive": true,
+     "rule_id": "MADE-08-E5",
+     "criterion_text": "Current use of P2Y12 inhibitors. Current use of aspirin at more than 100 mg a day. Aspirin at 100 mg a day or less is allowed."
+    }
+   ],
+   "title": "Constructed protocol 08, made up for this study",
+   "n_criteria": 16,
+   "sex": "ALL"
+  }
+ ]
+}

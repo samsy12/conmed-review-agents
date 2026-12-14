@@ -1,0 +1,14 @@
+{
+  "set": "dev",
+  "cases": 143,
+  "trials": 10,
+  "by_kind": {
+    "prohibited": 51,
+    "near_miss": 53,
+    "clean": 20,
+    "discretion": 3,
+    "missing": 16
+  },
+  "made_by": "conmed/cases.py from data/rules/curated_rules.json and conmed/knowledge/catalog.json; no model call",
+  "written_utc": "2026-12-10T19:06:32+00:00"
+}

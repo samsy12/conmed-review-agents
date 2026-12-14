@@ -1,0 +1,14 @@
+{
+  "set": "constructed",
+  "cases": 159,
+  "trials": 8,
+  "by_kind": {
+    "prohibited": 55,
+    "near_miss": 65,
+    "clean": 16,
+    "discretion": 3,
+    "missing": 20
+  },
+  "made_by": "conmed/cases.py from data/constructed/rules.json and conmed/knowledge/catalog.json; no model call",
+  "written_utc": "2026-12-10T22:53:45+00:00"
+}

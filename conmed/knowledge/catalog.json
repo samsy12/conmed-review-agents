@@ -1,0 +1,3991 @@
+{
+ "about": "    python scripts/build_knowledge.py",
+ "sources": {
+  "fda_table": {
+   "title": "For Healthcare Professionals | FDA's Examples of Drugs that Interact with CYP Enzymes and Transporter Systems, Table 1",
+   "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+   "page_dated": "2026-05-29",
+   "read_on": "2026-12-05",
+   "note": "FDA: inhibitors raise the exposure (AUC) of a sensitive substrate 5-fold or more (strong), 2- to under 5-fold (moderate) or 1.25- to under 2-fold (weak); inducers lower it by 80% or more (strong), 50% to under 80% (moderate) or 20% to under 50% (weak). The table gives examples and is not complete."
+  },
+  "steroid_equivalents": {
+   "title": "Liu D, et al. A practical guide to the monitoring and management of the complications of systemic corticosteroid therapy. Allergy Asthma Clin Immunol 2013;9:30, Table 3",
+   "url": "https://aacijournal.biomedcentral.com/articles/10.1186/1710-1492-9-30/tables/3",
+   "read_on": "2026-12-05"
+  },
+  "vaccines": {
+   "title": "CDC, U.S. Vaccine Names; and Timing and Spacing of Immunobiologics",
+   "url": "https://www.cdc.gov/vaccines/hcp/vaccines-us/index.html",
+   "read_on": "2026-12-05"
+  }
+ },
+ "systemic_routes": [
+  "oral",
+  "intravenous",
+  "subcutaneous",
+  "intramuscular"
+ ],
+ "ingredients": {
+  "tamsulosin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "finasteride": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "amlodipine": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "lisinopril": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "losartan": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "metoprolol": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "hydrochlorothiazide": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "metformin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "atorvastatin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "rosuvastatin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "levothyroxine": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "pantoprazole": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "famotidine": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "acetaminophen": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "docusate": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "ondansetron": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "loratadine": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "albuterol": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "oxybutynin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "allopurinol": {
+   "fda_table": [
+    {
+     "system": "CYP1A2",
+     "role": "inhibitor",
+     "strength": "weak"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "zolpidem": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "oxycodone": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "cholecalciferol": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "calcium carbonate": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "multivitamin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "omega-3 fatty acids": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "melatonin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "warfarin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "apixaban": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "rivaroxaban": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "edoxaban": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "dabigatran": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "enoxaparin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "aspirin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "clopidogrel": {
+   "fda_table": [
+    {
+     "system": "CYP2C8",
+     "role": "inhibitor",
+     "strength": "moderate"
+    },
+    {
+     "system": "CYP2B6",
+     "role": "inhibitor",
+     "strength": "weak"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "ticagrelor": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "weak"
+    },
+    {
+     "system": "BCRP",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "ibuprofen": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "naproxen": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "prednisone": {
+   "fda_table": [],
+   "fda_table_checked": true,
+   "mg_equal_to_5_mg_prednisone": 5
+  },
+  "prednisolone": {
+   "fda_table": [],
+   "fda_table_checked": true,
+   "mg_equal_to_5_mg_prednisone": 5
+  },
+  "methylprednisolone": {
+   "fda_table": [],
+   "fda_table_checked": true,
+   "mg_equal_to_5_mg_prednisone": 4
+  },
+  "dexamethasone": {
+   "fda_table": [],
+   "fda_table_checked": true,
+   "mg_equal_to_5_mg_prednisone": 0.75
+  },
+  "hydrocortisone": {
+   "fda_table": [],
+   "fda_table_checked": true,
+   "mg_equal_to_5_mg_prednisone": 20
+  },
+  "triamcinolone": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "fluticasone": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "budesonide": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "fludrocortisone": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "methotrexate": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "azathioprine": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "mycophenolate": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "cyclosporine": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "weak"
+    },
+    {
+     "system": "P-gp",
+     "role": "inhibitor",
+     "strength": ""
+    },
+    {
+     "system": "BCRP",
+     "role": "inhibitor",
+     "strength": ""
+    },
+    {
+     "system": "OATP1B1",
+     "role": "inhibitor",
+     "strength": ""
+    },
+    {
+     "system": "OATP1B3",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "tacrolimus": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "sirolimus": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "adalimumab": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "infliximab": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "etanercept": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "clarithromycin": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "strong"
+    },
+    {
+     "system": "P-gp",
+     "role": "inhibitor",
+     "strength": ""
+    },
+    {
+     "system": "OATP1B1",
+     "role": "inhibitor",
+     "strength": ""
+    },
+    {
+     "system": "OATP1B3",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "azithromycin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "itraconazole": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "strong"
+    },
+    {
+     "system": "P-gp",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "ketoconazole": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "strong"
+    },
+    {
+     "system": "P-gp",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "voriconazole": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "strong"
+    },
+    {
+     "system": "CYP2C19",
+     "role": "inhibitor",
+     "strength": "moderate"
+    },
+    {
+     "system": "CYP2B6",
+     "role": "inhibitor",
+     "strength": "weak"
+    },
+    {
+     "system": "CYP2C9",
+     "role": "inhibitor",
+     "strength": "weak"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "fluconazole": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "moderate"
+    },
+    {
+     "system": "CYP2C9",
+     "role": "inhibitor",
+     "strength": "moderate"
+    },
+    {
+     "system": "CYP2C19",
+     "role": "inhibitor",
+     "strength": "strong"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "diltiazem": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "moderate"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "verapamil": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "moderate"
+    },
+    {
+     "system": "P-gp",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "amiodarone": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "weak"
+    },
+    {
+     "system": "CYP2C9",
+     "role": "inhibitor",
+     "strength": "moderate"
+    },
+    {
+     "system": "CYP2D6",
+     "role": "inhibitor",
+     "strength": "weak"
+    },
+    {
+     "system": "P-gp",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "cimetidine": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "weak"
+    },
+    {
+     "system": "CYP1A2",
+     "role": "inhibitor",
+     "strength": "weak"
+    },
+    {
+     "system": "CYP2D6",
+     "role": "inhibitor",
+     "strength": "weak"
+    },
+    {
+     "system": "MATE1",
+     "role": "inhibitor",
+     "strength": ""
+    },
+    {
+     "system": "MATE2-K",
+     "role": "inhibitor",
+     "strength": ""
+    },
+    {
+     "system": "OCT2",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "febuxostat": {
+   "fda_table": [
+    {
+     "system": "BCRP",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "carbamazepine": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inducer",
+     "strength": "strong"
+    },
+    {
+     "system": "CYP2B6",
+     "role": "inducer",
+     "strength": "strong"
+    },
+    {
+     "system": "CYP2C9",
+     "role": "inducer",
+     "strength": "weak"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "phenytoin": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inducer",
+     "strength": "strong"
+    },
+    {
+     "system": "CYP1A2",
+     "role": "inducer",
+     "strength": "moderate"
+    },
+    {
+     "system": "CYP2C19",
+     "role": "inducer",
+     "strength": "moderate"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "phenobarbital": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inducer",
+     "strength": "moderate"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "primidone": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inducer",
+     "strength": "moderate"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "rifampin": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inducer",
+     "strength": "strong"
+    },
+    {
+     "system": "CYP2C19",
+     "role": "inducer",
+     "strength": "strong"
+    },
+    {
+     "system": "CYP1A2",
+     "role": "inducer",
+     "strength": "moderate"
+    },
+    {
+     "system": "CYP2B6",
+     "role": "inducer",
+     "strength": "moderate"
+    },
+    {
+     "system": "CYP2C8",
+     "role": "inducer",
+     "strength": "moderate"
+    },
+    {
+     "system": "CYP2C9",
+     "role": "inducer",
+     "strength": "moderate"
+    },
+    {
+     "system": "OATP1B1",
+     "role": "inhibitor",
+     "strength": ""
+    },
+    {
+     "system": "OATP1B3",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "modafinil": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inducer",
+     "strength": "weak"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "nirmatrelvir": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "ritonavir": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "strong"
+    },
+    {
+     "system": "CYP2B6",
+     "role": "inducer",
+     "strength": "weak"
+    },
+    {
+     "system": "CYP2C9",
+     "role": "inducer",
+     "strength": "weak"
+    },
+    {
+     "system": "CYP2C19",
+     "role": "inducer",
+     "strength": "weak"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "st. john's wort": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inducer",
+     "strength": "strong"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "curcumin": {
+   "fda_table": [
+    {
+     "system": "BCRP",
+     "role": "inhibitor",
+     "strength": ""
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "saw palmetto": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "ginkgo biloba": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "lactobacillus rhamnosus gg": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "saccharomyces boulardii": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "amoxicillin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "cephalexin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "nitrofurantoin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "ciprofloxacin": {
+   "fda_table": [
+    {
+     "system": "CYP3A",
+     "role": "inhibitor",
+     "strength": "moderate"
+    },
+    {
+     "system": "CYP1A2",
+     "role": "inhibitor",
+     "strength": "moderate"
+    }
+   ],
+   "fda_table_checked": true
+  },
+  "levofloxacin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "mupirocin": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "valacyclovir": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "entecavir": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "filgrastim": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "pegfilgrastim": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "epoetin alfa": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "darbepoetin alfa": {
+   "fda_table": [],
+   "fda_table_checked": true
+  },
+  "measles, mumps and rubella vaccine": {
+   "fda_table": [],
+   "fda_table_checked": false
+  },
+  "varicella vaccine": {
+   "fda_table": [],
+   "fda_table_checked": false
+  },
+  "influenza vaccine, live intranasal": {
+   "fda_table": [],
+   "fda_table_checked": false
+  },
+  "yellow fever vaccine": {
+   "fda_table": [],
+   "fda_table_checked": false
+  },
+  "typhoid vaccine, live oral": {
+   "fda_table": [],
+   "fda_table_checked": false
+  },
+  "influenza vaccine, inactivated": {
+   "fda_table": [],
+   "fda_table_checked": false
+  },
+  "covid-19 mrna vaccine": {
+   "fda_table": [],
+   "fda_table_checked": false
+  },
+  "zoster vaccine, recombinant": {
+   "fda_table": [],
+   "fda_table_checked": false
+  },
+  "pneumococcal conjugate vaccine": {
+   "fda_table": [],
+   "fda_table_checked": false
+  },
+  "tetanus, diphtheria and pertussis vaccine": {
+   "fda_table": [],
+   "fda_table_checked": false
+  }
+ },
+ "products": [
+  {
+   "key": "tamsulosin (oral)",
+   "ingredients": [
+    "tamsulosin"
+   ],
+   "generic": "tamsulosin",
+   "other_names": [],
+   "brands": [
+    "Flomax"
+   ],
+   "typos": [],
+   "classes": [
+    "alpha_blocker"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "enlarged prostate",
+   "background": true,
+   "men_only": true,
+   "sigs": [
+    {
+     "dose": "0.4 mg",
+     "amount": 0.4,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily at bedtime"
+    }
+   ]
+  },
+  {
+   "key": "finasteride (oral)",
+   "ingredients": [
+    "finasteride"
+   ],
+   "generic": "finasteride",
+   "other_names": [],
+   "brands": [
+    "Proscar"
+   ],
+   "typos": [],
+   "classes": [
+    "five_alpha_reductase_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "enlarged prostate",
+   "background": true,
+   "men_only": true,
+   "sigs": [
+    {
+     "dose": "5 mg",
+     "amount": 5,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "amlodipine (oral)",
+   "ingredients": [
+    "amlodipine"
+   ],
+   "generic": "amlodipine",
+   "other_names": [],
+   "brands": [
+    "Norvasc"
+   ],
+   "typos": [
+    "amlodopine"
+   ],
+   "classes": [
+    "calcium_channel_blocker"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "high blood pressure",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "5 mg",
+     "amount": 5,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "lisinopril (oral)",
+   "ingredients": [
+    "lisinopril"
+   ],
+   "generic": "lisinopril",
+   "other_names": [],
+   "brands": [
+    "Zestril",
+    "Prinivil"
+   ],
+   "typos": [
+    "lisinipril"
+   ],
+   "classes": [
+    "ace_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "high blood pressure",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "10 mg",
+     "amount": 10,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "losartan (oral)",
+   "ingredients": [
+    "losartan"
+   ],
+   "generic": "losartan",
+   "other_names": [],
+   "brands": [
+    "Cozaar"
+   ],
+   "typos": [],
+   "classes": [
+    "angiotensin_receptor_blocker"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "high blood pressure",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "50 mg",
+     "amount": 50,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "metoprolol (oral)",
+   "ingredients": [
+    "metoprolol"
+   ],
+   "generic": "metoprolol succinate",
+   "other_names": [],
+   "brands": [
+    "Toprol XL"
+   ],
+   "typos": [],
+   "classes": [
+    "beta_blocker"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "high blood pressure",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "50 mg",
+     "amount": 50,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "hydrochlorothiazide (oral)",
+   "ingredients": [
+    "hydrochlorothiazide"
+   ],
+   "generic": "hydrochlorothiazide",
+   "other_names": [],
+   "brands": [
+    "Microzide"
+   ],
+   "typos": [
+    "HCTZ"
+   ],
+   "classes": [
+    "thiazide_diuretic"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "high blood pressure",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "25 mg",
+     "amount": 25,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "metformin (oral)",
+   "ingredients": [
+    "metformin"
+   ],
+   "generic": "metformin",
+   "other_names": [],
+   "brands": [
+    "Glucophage"
+   ],
+   "typos": [
+    "metformin HCl"
+   ],
+   "classes": [
+    "biguanide"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "type 2 diabetes",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1000 mg",
+     "amount": 1000,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "atorvastatin (oral)",
+   "ingredients": [
+    "atorvastatin"
+   ],
+   "generic": "atorvastatin",
+   "other_names": [],
+   "brands": [
+    "Lipitor"
+   ],
+   "typos": [
+    "atorvastatine"
+   ],
+   "classes": [
+    "statin"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "high cholesterol",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "20 mg",
+     "amount": 20,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "rosuvastatin (oral)",
+   "ingredients": [
+    "rosuvastatin"
+   ],
+   "generic": "rosuvastatin",
+   "other_names": [],
+   "brands": [
+    "Crestor"
+   ],
+   "typos": [],
+   "classes": [
+    "statin"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "high cholesterol",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "10 mg",
+     "amount": 10,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "levothyroxine (oral)",
+   "ingredients": [
+    "levothyroxine"
+   ],
+   "generic": "levothyroxine",
+   "other_names": [],
+   "brands": [
+    "Synthroid",
+    "Levoxyl"
+   ],
+   "typos": [],
+   "classes": [
+    "thyroid_hormone"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "hypothyroidism",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "75 mcg",
+     "amount": 75,
+     "unit": "mcg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "pantoprazole (oral)",
+   "ingredients": [
+    "pantoprazole"
+   ],
+   "generic": "pantoprazole",
+   "other_names": [],
+   "brands": [
+    "Protonix"
+   ],
+   "typos": [],
+   "classes": [
+    "proton_pump_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "acid reflux",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "40 mg",
+     "amount": 40,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "famotidine (oral)",
+   "ingredients": [
+    "famotidine"
+   ],
+   "generic": "famotidine",
+   "other_names": [],
+   "brands": [
+    "Pepcid"
+   ],
+   "typos": [],
+   "classes": [
+    "h2_blocker"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "acid reflux",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "20 mg",
+     "amount": 20,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "acetaminophen (oral)",
+   "ingredients": [
+    "acetaminophen"
+   ],
+   "generic": "acetaminophen",
+   "other_names": [],
+   "brands": [
+    "Tylenol"
+   ],
+   "typos": [
+    "APAP"
+   ],
+   "classes": [
+    "analgesic"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "pain",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "500 mg",
+     "amount": 500,
+     "unit": "mg",
+     "per_day": 0,
+     "frequency": "every 6 hours as needed"
+    }
+   ]
+  },
+  {
+   "key": "docusate (oral)",
+   "ingredients": [
+    "docusate"
+   ],
+   "generic": "docusate",
+   "other_names": [],
+   "brands": [
+    "Colace"
+   ],
+   "typos": [],
+   "classes": [
+    "stool_softener"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "constipation",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "100 mg",
+     "amount": 100,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "ondansetron (oral)",
+   "ingredients": [
+    "ondansetron"
+   ],
+   "generic": "ondansetron",
+   "other_names": [],
+   "brands": [
+    "Zofran"
+   ],
+   "typos": [],
+   "classes": [
+    "antiemetic"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "nausea",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "8 mg",
+     "amount": 8,
+     "unit": "mg",
+     "per_day": 0,
+     "frequency": "every 8 hours as needed"
+    }
+   ]
+  },
+  {
+   "key": "loratadine (oral)",
+   "ingredients": [
+    "loratadine"
+   ],
+   "generic": "loratadine",
+   "other_names": [],
+   "brands": [
+    "Claritin"
+   ],
+   "typos": [],
+   "classes": [
+    "antihistamine"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "seasonal allergies",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "10 mg",
+     "amount": 10,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "albuterol (inhaled)",
+   "ingredients": [
+    "albuterol"
+   ],
+   "generic": "albuterol",
+   "other_names": [],
+   "brands": [
+    "ProAir HFA",
+    "Ventolin HFA"
+   ],
+   "typos": [],
+   "classes": [
+    "bronchodilator"
+   ],
+   "route": "inhaled",
+   "kind": "drug",
+   "indication": "asthma",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "2 puffs",
+     "amount": 2,
+     "unit": "puffs",
+     "per_day": 0,
+     "frequency": "every 4 hours as needed"
+    }
+   ]
+  },
+  {
+   "key": "oxybutynin (oral)",
+   "ingredients": [
+    "oxybutynin"
+   ],
+   "generic": "oxybutynin",
+   "other_names": [],
+   "brands": [
+    "Ditropan XL"
+   ],
+   "typos": [],
+   "classes": [
+    "antimuscarinic"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "overactive bladder",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "10 mg",
+     "amount": 10,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "allopurinol (oral)",
+   "ingredients": [
+    "allopurinol"
+   ],
+   "generic": "allopurinol",
+   "other_names": [],
+   "brands": [
+    "Zyloprim"
+   ],
+   "typos": [],
+   "classes": [
+    "xanthine_oxidase_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "gout",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "300 mg",
+     "amount": 300,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "zolpidem (oral)",
+   "ingredients": [
+    "zolpidem"
+   ],
+   "generic": "zolpidem",
+   "other_names": [],
+   "brands": [
+    "Ambien"
+   ],
+   "typos": [],
+   "classes": [
+    "hypnotic"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "insomnia",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "5 mg",
+     "amount": 5,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "at bedtime"
+    }
+   ]
+  },
+  {
+   "key": "oxycodone (oral)",
+   "ingredients": [
+    "oxycodone"
+   ],
+   "generic": "oxycodone",
+   "other_names": [],
+   "brands": [
+    "Roxicodone"
+   ],
+   "typos": [],
+   "classes": [
+    "opioid"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "cancer pain",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "5 mg",
+     "amount": 5,
+     "unit": "mg",
+     "per_day": 0,
+     "frequency": "every 6 hours as needed"
+    }
+   ]
+  },
+  {
+   "key": "cholecalciferol (oral)",
+   "ingredients": [
+    "cholecalciferol"
+   ],
+   "generic": "vitamin D3",
+   "other_names": [
+    "vitamin D"
+   ],
+   "brands": [],
+   "typos": [],
+   "classes": [
+    "vitamin_or_mineral"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "bone health",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "2000 units",
+     "amount": 2000,
+     "unit": "units",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "calcium carbonate (oral)",
+   "ingredients": [
+    "calcium carbonate"
+   ],
+   "generic": "calcium carbonate",
+   "other_names": [],
+   "brands": [
+    "Caltrate",
+    "Tums"
+   ],
+   "typos": [],
+   "classes": [
+    "vitamin_or_mineral"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "bone health",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "600 mg",
+     "amount": 600,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "multivitamin (oral)",
+   "ingredients": [
+    "multivitamin"
+   ],
+   "generic": "multivitamin",
+   "other_names": [],
+   "brands": [
+    "Centrum Silver"
+   ],
+   "typos": [],
+   "classes": [
+    "vitamin_or_mineral"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "general health",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 tablet",
+     "amount": 1,
+     "unit": "tablet",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "omega-3 fatty acids (oral)",
+   "ingredients": [
+    "omega-3 fatty acids"
+   ],
+   "generic": "fish oil",
+   "other_names": [],
+   "brands": [],
+   "typos": [],
+   "classes": [
+    "dietary_supplement"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "heart health",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1000 mg",
+     "amount": 1000,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "melatonin (oral)",
+   "ingredients": [
+    "melatonin"
+   ],
+   "generic": "melatonin",
+   "other_names": [],
+   "brands": [],
+   "typos": [],
+   "classes": [
+    "dietary_supplement"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "sleep",
+   "background": true,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "3 mg",
+     "amount": 3,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "at bedtime"
+    }
+   ]
+  },
+  {
+   "key": "warfarin (oral)",
+   "ingredients": [
+    "warfarin"
+   ],
+   "generic": "warfarin",
+   "other_names": [],
+   "brands": [
+    "Coumadin",
+    "Jantoven"
+   ],
+   "typos": [
+    "warfarin sodium",
+    "coumadine"
+   ],
+   "classes": [
+    "anticoagulant",
+    "vitamin_k_antagonist"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "atrial fibrillation",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "5 mg",
+     "amount": 5,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    },
+    {
+     "dose": "1 mg",
+     "amount": 1,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "apixaban (oral)",
+   "ingredients": [
+    "apixaban"
+   ],
+   "generic": "apixaban",
+   "other_names": [],
+   "brands": [
+    "Eliquis"
+   ],
+   "typos": [
+    "apixiban"
+   ],
+   "classes": [
+    "anticoagulant",
+    "factor_xa_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "atrial fibrillation",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "5 mg",
+     "amount": 5,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "rivaroxaban (oral)",
+   "ingredients": [
+    "rivaroxaban"
+   ],
+   "generic": "rivaroxaban",
+   "other_names": [],
+   "brands": [
+    "Xarelto"
+   ],
+   "typos": [
+    "rivaroxiban"
+   ],
+   "classes": [
+    "anticoagulant",
+    "factor_xa_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "prior deep vein thrombosis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "20 mg",
+     "amount": 20,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily with dinner"
+    }
+   ]
+  },
+  {
+   "key": "edoxaban (oral)",
+   "ingredients": [
+    "edoxaban"
+   ],
+   "generic": "edoxaban",
+   "other_names": [],
+   "brands": [
+    "Savaysa"
+   ],
+   "typos": [],
+   "classes": [
+    "anticoagulant",
+    "factor_xa_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "atrial fibrillation",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "60 mg",
+     "amount": 60,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "dabigatran (oral)",
+   "ingredients": [
+    "dabigatran"
+   ],
+   "generic": "dabigatran",
+   "other_names": [],
+   "brands": [
+    "Pradaxa"
+   ],
+   "typos": [],
+   "classes": [
+    "anticoagulant",
+    "direct_thrombin_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "atrial fibrillation",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "150 mg",
+     "amount": 150,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "enoxaparin (subcutaneous)",
+   "ingredients": [
+    "enoxaparin"
+   ],
+   "generic": "enoxaparin",
+   "other_names": [],
+   "brands": [
+    "Lovenox"
+   ],
+   "typos": [],
+   "classes": [
+    "anticoagulant",
+    "low_molecular_weight_heparin"
+   ],
+   "route": "subcutaneous",
+   "kind": "drug",
+   "indication": "pulmonary embolism (treatment dose)",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "80 mg",
+     "amount": 80,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "every 12 hours"
+    }
+   ]
+  },
+  {
+   "key": "aspirin (oral)",
+   "ingredients": [
+    "aspirin"
+   ],
+   "generic": "aspirin",
+   "other_names": [],
+   "brands": [
+    "Bayer Aspirin",
+    "Ecotrin"
+   ],
+   "typos": [
+    "ASA"
+   ],
+   "classes": [
+    "antiplatelet",
+    "salicylate"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "heart protection",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "81 mg",
+     "amount": 81,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    },
+    {
+     "dose": "325 mg",
+     "amount": 325,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "clopidogrel (oral)",
+   "ingredients": [
+    "clopidogrel"
+   ],
+   "generic": "clopidogrel",
+   "other_names": [],
+   "brands": [
+    "Plavix"
+   ],
+   "typos": [
+    "clopidogrel bisulfate"
+   ],
+   "classes": [
+    "antiplatelet",
+    "p2y12_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "coronary stent",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "75 mg",
+     "amount": 75,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "ticagrelor (oral)",
+   "ingredients": [
+    "ticagrelor"
+   ],
+   "generic": "ticagrelor",
+   "other_names": [],
+   "brands": [
+    "Brilinta"
+   ],
+   "typos": [],
+   "classes": [
+    "antiplatelet",
+    "p2y12_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "prior heart attack",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "90 mg",
+     "amount": 90,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "ibuprofen (oral)",
+   "ingredients": [
+    "ibuprofen"
+   ],
+   "generic": "ibuprofen",
+   "other_names": [],
+   "brands": [
+    "Advil",
+    "Motrin"
+   ],
+   "typos": [],
+   "classes": [
+    "nsaid"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "knee arthritis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "400 mg",
+     "amount": 400,
+     "unit": "mg",
+     "per_day": 3,
+     "frequency": "three times daily with food"
+    }
+   ]
+  },
+  {
+   "key": "naproxen (oral)",
+   "ingredients": [
+    "naproxen"
+   ],
+   "generic": "naproxen",
+   "other_names": [],
+   "brands": [
+    "Aleve",
+    "Naprosyn"
+   ],
+   "typos": [],
+   "classes": [
+    "nsaid"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "back pain",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "220 mg",
+     "amount": 220,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "prednisone (oral)",
+   "ingredients": [
+    "prednisone"
+   ],
+   "generic": "prednisone",
+   "other_names": [],
+   "brands": [
+    "Deltasone"
+   ],
+   "typos": [
+    "prednison"
+   ],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "polymyalgia rheumatica",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "5 mg",
+     "amount": 5,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    },
+    {
+     "dose": "10 mg",
+     "amount": 10,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    },
+    {
+     "dose": "20 mg",
+     "amount": 20,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    },
+    {
+     "dose": "40 mg",
+     "amount": 40,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "prednisolone (oral)",
+   "ingredients": [
+    "prednisolone"
+   ],
+   "generic": "prednisolone",
+   "other_names": [],
+   "brands": [
+    "Orapred"
+   ],
+   "typos": [],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "inflammatory arthritis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "15 mg",
+     "amount": 15,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "methylprednisolone (oral)",
+   "ingredients": [
+    "methylprednisolone"
+   ],
+   "generic": "methylprednisolone",
+   "other_names": [],
+   "brands": [
+    "Medrol"
+   ],
+   "typos": [
+    "methylprednisolon"
+   ],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "rheumatoid arthritis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "4 mg",
+     "amount": 4,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    },
+    {
+     "dose": "16 mg",
+     "amount": 16,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "dexamethasone (oral)",
+   "ingredients": [
+    "dexamethasone"
+   ],
+   "generic": "dexamethasone",
+   "other_names": [],
+   "brands": [
+    "Decadron"
+   ],
+   "typos": [],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "appetite and fatigue",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "0.5 mg",
+     "amount": 0.5,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    },
+    {
+     "dose": "4 mg",
+     "amount": 4,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    },
+    {
+     "dose": "4 mg",
+     "amount": 4,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "hydrocortisone (oral)",
+   "ingredients": [
+    "hydrocortisone"
+   ],
+   "generic": "hydrocortisone",
+   "other_names": [],
+   "brands": [
+    "Cortef"
+   ],
+   "typos": [],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "adrenal insufficiency",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "10 mg",
+     "amount": 10,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "hydrocortisone (topical)",
+   "ingredients": [
+    "hydrocortisone"
+   ],
+   "generic": "hydrocortisone 1% cream",
+   "other_names": [],
+   "brands": [],
+   "typos": [],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "topical",
+   "kind": "drug",
+   "indication": "eczema",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1% cream",
+     "amount": 0,
+     "unit": "",
+     "per_day": 2,
+     "frequency": "to the rash twice daily"
+    }
+   ]
+  },
+  {
+   "key": "triamcinolone (topical)",
+   "ingredients": [
+    "triamcinolone"
+   ],
+   "generic": "triamcinolone 0.1% cream",
+   "other_names": [],
+   "brands": [
+    "Kenalog"
+   ],
+   "typos": [],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "topical",
+   "kind": "drug",
+   "indication": "psoriasis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "0.1% cream",
+     "amount": 0,
+     "unit": "",
+     "per_day": 2,
+     "frequency": "to the affected skin twice daily"
+    }
+   ]
+  },
+  {
+   "key": "triamcinolone (intra-articular)",
+   "ingredients": [
+    "triamcinolone"
+   ],
+   "generic": "triamcinolone acetonide injection",
+   "other_names": [],
+   "brands": [
+    "Kenalog-40"
+   ],
+   "typos": [],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "intra-articular",
+   "kind": "drug",
+   "indication": "knee arthritis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "40 mg",
+     "amount": 40,
+     "unit": "mg",
+     "per_day": 0,
+     "frequency": "one injection into the right knee"
+    }
+   ]
+  },
+  {
+   "key": "fluticasone (intranasal)",
+   "ingredients": [
+    "fluticasone"
+   ],
+   "generic": "fluticasone nasal spray",
+   "other_names": [],
+   "brands": [
+    "Flonase"
+   ],
+   "typos": [],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "intranasal",
+   "kind": "drug",
+   "indication": "allergic rhinitis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "50 mcg per spray",
+     "amount": 50,
+     "unit": "mcg",
+     "per_day": 1,
+     "frequency": "2 sprays in each nostril once daily"
+    }
+   ]
+  },
+  {
+   "key": "fluticasone (inhaled)",
+   "ingredients": [
+    "fluticasone"
+   ],
+   "generic": "fluticasone inhaler",
+   "other_names": [],
+   "brands": [
+    "Flovent HFA"
+   ],
+   "typos": [],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "inhaled",
+   "kind": "drug",
+   "indication": "asthma",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "110 mcg",
+     "amount": 110,
+     "unit": "mcg",
+     "per_day": 2,
+     "frequency": "2 puffs twice daily"
+    }
+   ]
+  },
+  {
+   "key": "budesonide (inhaled)",
+   "ingredients": [
+    "budesonide"
+   ],
+   "generic": "budesonide inhaler",
+   "other_names": [],
+   "brands": [
+    "Pulmicort Flexhaler"
+   ],
+   "typos": [],
+   "classes": [
+    "corticosteroid",
+    "glucocorticoid"
+   ],
+   "route": "inhaled",
+   "kind": "drug",
+   "indication": "asthma",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "180 mcg",
+     "amount": 180,
+     "unit": "mcg",
+     "per_day": 2,
+     "frequency": "2 puffs twice daily"
+    }
+   ]
+  },
+  {
+   "key": "fludrocortisone (oral)",
+   "ingredients": [
+    "fludrocortisone"
+   ],
+   "generic": "fludrocortisone",
+   "other_names": [],
+   "brands": [
+    "Florinef"
+   ],
+   "typos": [],
+   "classes": [
+    "corticosteroid",
+    "mineralocorticoid"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "orthostatic hypotension",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "0.1 mg",
+     "amount": 0.1,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "methotrexate (oral)",
+   "ingredients": [
+    "methotrexate"
+   ],
+   "generic": "methotrexate",
+   "other_names": [],
+   "brands": [
+    "Trexall"
+   ],
+   "typos": [
+    "MTX"
+   ],
+   "classes": [
+    "immunosuppressant",
+    "antimetabolite"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "rheumatoid arthritis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "15 mg",
+     "amount": 15,
+     "unit": "mg",
+     "per_day": 0,
+     "frequency": "once a week"
+    }
+   ]
+  },
+  {
+   "key": "azathioprine (oral)",
+   "ingredients": [
+    "azathioprine"
+   ],
+   "generic": "azathioprine",
+   "other_names": [],
+   "brands": [
+    "Imuran"
+   ],
+   "typos": [],
+   "classes": [
+    "immunosuppressant",
+    "antimetabolite"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "ulcerative colitis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "100 mg",
+     "amount": 100,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "mycophenolate (oral)",
+   "ingredients": [
+    "mycophenolate"
+   ],
+   "generic": "mycophenolate mofetil",
+   "other_names": [],
+   "brands": [
+    "CellCept"
+   ],
+   "typos": [],
+   "classes": [
+    "immunosuppressant",
+    "antimetabolite"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "kidney transplant",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1000 mg",
+     "amount": 1000,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "cyclosporine (oral)",
+   "ingredients": [
+    "cyclosporine"
+   ],
+   "generic": "cyclosporine",
+   "other_names": [],
+   "brands": [
+    "Neoral"
+   ],
+   "typos": [
+    "ciclosporin"
+   ],
+   "classes": [
+    "immunosuppressant",
+    "calcineurin_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "psoriasis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "100 mg",
+     "amount": 100,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "tacrolimus (oral)",
+   "ingredients": [
+    "tacrolimus"
+   ],
+   "generic": "tacrolimus",
+   "other_names": [],
+   "brands": [
+    "Prograf"
+   ],
+   "typos": [],
+   "classes": [
+    "immunosuppressant",
+    "calcineurin_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "kidney transplant",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "2 mg",
+     "amount": 2,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "sirolimus (oral)",
+   "ingredients": [
+    "sirolimus"
+   ],
+   "generic": "sirolimus",
+   "other_names": [],
+   "brands": [
+    "Rapamune"
+   ],
+   "typos": [],
+   "classes": [
+    "immunosuppressant",
+    "mtor_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "kidney transplant",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "2 mg",
+     "amount": 2,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "adalimumab (subcutaneous)",
+   "ingredients": [
+    "adalimumab"
+   ],
+   "generic": "adalimumab",
+   "other_names": [],
+   "brands": [
+    "Humira"
+   ],
+   "typos": [],
+   "classes": [
+    "immunosuppressant",
+    "anti_tnf"
+   ],
+   "route": "subcutaneous",
+   "kind": "drug",
+   "indication": "Crohn's disease",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "40 mg",
+     "amount": 40,
+     "unit": "mg",
+     "per_day": 0,
+     "frequency": "every 2 weeks"
+    }
+   ]
+  },
+  {
+   "key": "infliximab (intravenous)",
+   "ingredients": [
+    "infliximab"
+   ],
+   "generic": "infliximab",
+   "other_names": [],
+   "brands": [
+    "Remicade"
+   ],
+   "typos": [],
+   "classes": [
+    "immunosuppressant",
+    "anti_tnf"
+   ],
+   "route": "intravenous",
+   "kind": "drug",
+   "indication": "ulcerative colitis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "400 mg",
+     "amount": 400,
+     "unit": "mg",
+     "per_day": 0,
+     "frequency": "infusion every 8 weeks"
+    }
+   ]
+  },
+  {
+   "key": "etanercept (subcutaneous)",
+   "ingredients": [
+    "etanercept"
+   ],
+   "generic": "etanercept",
+   "other_names": [],
+   "brands": [
+    "Enbrel"
+   ],
+   "typos": [],
+   "classes": [
+    "immunosuppressant",
+    "anti_tnf"
+   ],
+   "route": "subcutaneous",
+   "kind": "drug",
+   "indication": "psoriatic arthritis",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "50 mg",
+     "amount": 50,
+     "unit": "mg",
+     "per_day": 0,
+     "frequency": "once a week"
+    }
+   ]
+  },
+  {
+   "key": "clarithromycin (oral)",
+   "ingredients": [
+    "clarithromycin"
+   ],
+   "generic": "clarithromycin",
+   "other_names": [],
+   "brands": [
+    "Biaxin"
+   ],
+   "typos": [],
+   "classes": [
+    "antibiotic",
+    "macrolide"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "long-term treatment of a lung infection (MAC)",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "500 mg",
+     "amount": 500,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "azithromycin (oral)",
+   "ingredients": [
+    "azithromycin"
+   ],
+   "generic": "azithromycin",
+   "other_names": [],
+   "brands": [
+    "Zithromax"
+   ],
+   "typos": [
+    "azithromycine"
+   ],
+   "classes": [
+    "antibiotic",
+    "macrolide"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "long-term prevention of COPD flares",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "250 mg",
+     "amount": 250,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "itraconazole (oral)",
+   "ingredients": [
+    "itraconazole"
+   ],
+   "generic": "itraconazole",
+   "other_names": [],
+   "brands": [
+    "Sporanox"
+   ],
+   "typos": [],
+   "classes": [
+    "antifungal",
+    "azole_antifungal"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "fungal nail infection",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "200 mg",
+     "amount": 200,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "ketoconazole (oral)",
+   "ingredients": [
+    "ketoconazole"
+   ],
+   "generic": "ketoconazole tablets",
+   "other_names": [],
+   "brands": [],
+   "typos": [],
+   "classes": [
+    "antifungal",
+    "azole_antifungal"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "fungal infection",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "200 mg",
+     "amount": 200,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "voriconazole (oral)",
+   "ingredients": [
+    "voriconazole"
+   ],
+   "generic": "voriconazole",
+   "other_names": [],
+   "brands": [
+    "Vfend"
+   ],
+   "typos": [],
+   "classes": [
+    "antifungal",
+    "azole_antifungal"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "chronic fungal lung infection",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "200 mg",
+     "amount": 200,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "fluconazole (oral)",
+   "ingredients": [
+    "fluconazole"
+   ],
+   "generic": "fluconazole",
+   "other_names": [],
+   "brands": [
+    "Diflucan"
+   ],
+   "typos": [],
+   "classes": [
+    "antifungal",
+    "azole_antifungal"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "long-term prevention of a fungal infection",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "200 mg",
+     "amount": 200,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "diltiazem (oral)",
+   "ingredients": [
+    "diltiazem"
+   ],
+   "generic": "diltiazem",
+   "other_names": [],
+   "brands": [
+    "Cardizem CD",
+    "Cartia XT"
+   ],
+   "typos": [],
+   "classes": [
+    "calcium_channel_blocker"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "atrial fibrillation rate control",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "180 mg",
+     "amount": 180,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "verapamil (oral)",
+   "ingredients": [
+    "verapamil"
+   ],
+   "generic": "verapamil",
+   "other_names": [],
+   "brands": [
+    "Calan SR"
+   ],
+   "typos": [],
+   "classes": [
+    "calcium_channel_blocker"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "high blood pressure",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "240 mg",
+     "amount": 240,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "amiodarone (oral)",
+   "ingredients": [
+    "amiodarone"
+   ],
+   "generic": "amiodarone",
+   "other_names": [],
+   "brands": [
+    "Pacerone"
+   ],
+   "typos": [],
+   "classes": [
+    "antiarrhythmic"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "atrial fibrillation",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "200 mg",
+     "amount": 200,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "cimetidine (oral)",
+   "ingredients": [
+    "cimetidine"
+   ],
+   "generic": "cimetidine",
+   "other_names": [],
+   "brands": [
+    "Tagamet HB"
+   ],
+   "typos": [],
+   "classes": [
+    "h2_blocker"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "heartburn",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "200 mg",
+     "amount": 200,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "febuxostat (oral)",
+   "ingredients": [
+    "febuxostat"
+   ],
+   "generic": "febuxostat",
+   "other_names": [],
+   "brands": [
+    "Uloric"
+   ],
+   "typos": [],
+   "classes": [
+    "xanthine_oxidase_inhibitor"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "gout",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "40 mg",
+     "amount": 40,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "carbamazepine (oral)",
+   "ingredients": [
+    "carbamazepine"
+   ],
+   "generic": "carbamazepine",
+   "other_names": [],
+   "brands": [
+    "Tegretol"
+   ],
+   "typos": [
+    "carbamazapine"
+   ],
+   "classes": [
+    "anticonvulsant"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "trigeminal neuralgia",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "200 mg",
+     "amount": 200,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "phenytoin (oral)",
+   "ingredients": [
+    "phenytoin"
+   ],
+   "generic": "phenytoin",
+   "other_names": [],
+   "brands": [
+    "Dilantin"
+   ],
+   "typos": [],
+   "classes": [
+    "anticonvulsant"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "seizure disorder",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "300 mg",
+     "amount": 300,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "phenobarbital (oral)",
+   "ingredients": [
+    "phenobarbital"
+   ],
+   "generic": "phenobarbital",
+   "other_names": [],
+   "brands": [],
+   "typos": [],
+   "classes": [
+    "anticonvulsant",
+    "barbiturate"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "seizure disorder",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "60 mg",
+     "amount": 60,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "at bedtime"
+    }
+   ]
+  },
+  {
+   "key": "primidone (oral)",
+   "ingredients": [
+    "primidone"
+   ],
+   "generic": "primidone",
+   "other_names": [],
+   "brands": [
+    "Mysoline"
+   ],
+   "typos": [],
+   "classes": [
+    "anticonvulsant"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "essential tremor",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "250 mg",
+     "amount": 250,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "rifampin (oral)",
+   "ingredients": [
+    "rifampin"
+   ],
+   "generic": "rifampin",
+   "other_names": [],
+   "brands": [
+    "Rifadin"
+   ],
+   "typos": [
+    "rifampicin"
+   ],
+   "classes": [
+    "antibiotic",
+    "rifamycin"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "latent tuberculosis (4-month course)",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "600 mg",
+     "amount": 600,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "modafinil (oral)",
+   "ingredients": [
+    "modafinil"
+   ],
+   "generic": "modafinil",
+   "other_names": [],
+   "brands": [
+    "Provigil"
+   ],
+   "typos": [],
+   "classes": [
+    "wakefulness_agent"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "sleep apnea sleepiness",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "200 mg",
+     "amount": 200,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "every morning"
+    }
+   ]
+  },
+  {
+   "key": "nirmatrelvir/ritonavir (oral)",
+   "ingredients": [
+    "nirmatrelvir",
+    "ritonavir"
+   ],
+   "generic": "nirmatrelvir / ritonavir",
+   "other_names": [],
+   "brands": [
+    "Paxlovid"
+   ],
+   "typos": [],
+   "classes": [
+    "antiviral"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "COVID-19",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "300 mg/100 mg",
+     "amount": 0,
+     "unit": "",
+     "per_day": 2,
+     "frequency": "twice daily for 5 days"
+    }
+   ]
+  },
+  {
+   "key": "st. john's wort (oral)",
+   "ingredients": [
+    "st. john's wort"
+   ],
+   "generic": "St. John's wort",
+   "other_names": [
+    "St John's wort",
+    "hypericum"
+   ],
+   "brands": [],
+   "typos": [],
+   "classes": [
+    "herbal_supplement"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "low mood",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "300 mg",
+     "amount": 300,
+     "unit": "mg",
+     "per_day": 3,
+     "frequency": "three times daily"
+    }
+   ]
+  },
+  {
+   "key": "curcumin (oral)",
+   "ingredients": [
+    "curcumin"
+   ],
+   "generic": "turmeric (curcumin)",
+   "other_names": [
+    "curcumin"
+   ],
+   "brands": [],
+   "typos": [],
+   "classes": [
+    "herbal_supplement"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "joint pain",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1000 mg",
+     "amount": 1000,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "saw palmetto (oral)",
+   "ingredients": [
+    "saw palmetto"
+   ],
+   "generic": "saw palmetto",
+   "other_names": [],
+   "brands": [],
+   "typos": [],
+   "classes": [
+    "herbal_supplement"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "urinary symptoms",
+   "background": false,
+   "men_only": true,
+   "sigs": [
+    {
+     "dose": "320 mg",
+     "amount": 320,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "ginkgo biloba (oral)",
+   "ingredients": [
+    "ginkgo biloba"
+   ],
+   "generic": "ginkgo biloba",
+   "other_names": [
+    "ginkgo"
+   ],
+   "brands": [],
+   "typos": [],
+   "classes": [
+    "herbal_supplement"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "memory",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "120 mg",
+     "amount": 120,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "lactobacillus rhamnosus gg (oral)",
+   "ingredients": [
+    "lactobacillus rhamnosus gg"
+   ],
+   "generic": "Lactobacillus rhamnosus GG probiotic",
+   "other_names": [],
+   "brands": [
+    "Culturelle"
+   ],
+   "typos": [],
+   "classes": [
+    "probiotic"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "digestive health",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 capsule",
+     "amount": 1,
+     "unit": "capsule",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "saccharomyces boulardii (oral)",
+   "ingredients": [
+    "saccharomyces boulardii"
+   ],
+   "generic": "Saccharomyces boulardii probiotic",
+   "other_names": [],
+   "brands": [
+    "Florastor"
+   ],
+   "typos": [],
+   "classes": [
+    "probiotic"
+   ],
+   "route": "oral",
+   "kind": "supplement",
+   "indication": "digestive health",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "250 mg",
+     "amount": 250,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "amoxicillin (oral)",
+   "ingredients": [
+    "amoxicillin"
+   ],
+   "generic": "amoxicillin",
+   "other_names": [],
+   "brands": [
+    "Amoxil"
+   ],
+   "typos": [],
+   "classes": [
+    "antibiotic",
+    "penicillin"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "dental infection",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "500 mg",
+     "amount": 500,
+     "unit": "mg",
+     "per_day": 3,
+     "frequency": "three times daily"
+    }
+   ]
+  },
+  {
+   "key": "cephalexin (oral)",
+   "ingredients": [
+    "cephalexin"
+   ],
+   "generic": "cephalexin",
+   "other_names": [],
+   "brands": [
+    "Keflex"
+   ],
+   "typos": [],
+   "classes": [
+    "antibiotic",
+    "cephalosporin"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "skin infection",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "500 mg",
+     "amount": 500,
+     "unit": "mg",
+     "per_day": 4,
+     "frequency": "four times daily"
+    }
+   ]
+  },
+  {
+   "key": "nitrofurantoin (oral)",
+   "ingredients": [
+    "nitrofurantoin"
+   ],
+   "generic": "nitrofurantoin",
+   "other_names": [],
+   "brands": [
+    "Macrobid"
+   ],
+   "typos": [],
+   "classes": [
+    "antibiotic"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "urinary tract infection",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "100 mg",
+     "amount": 100,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "ciprofloxacin (oral)",
+   "ingredients": [
+    "ciprofloxacin"
+   ],
+   "generic": "ciprofloxacin",
+   "other_names": [],
+   "brands": [
+    "Cipro"
+   ],
+   "typos": [],
+   "classes": [
+    "antibiotic",
+    "fluoroquinolone"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "prostatitis (4-week course)",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "500 mg",
+     "amount": 500,
+     "unit": "mg",
+     "per_day": 2,
+     "frequency": "twice daily"
+    }
+   ]
+  },
+  {
+   "key": "levofloxacin (oral)",
+   "ingredients": [
+    "levofloxacin"
+   ],
+   "generic": "levofloxacin",
+   "other_names": [],
+   "brands": [
+    "Levaquin"
+   ],
+   "typos": [],
+   "classes": [
+    "antibiotic",
+    "fluoroquinolone"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "prostatitis (4-week course)",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "500 mg",
+     "amount": 500,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "mupirocin (topical)",
+   "ingredients": [
+    "mupirocin"
+   ],
+   "generic": "mupirocin 2% ointment",
+   "other_names": [],
+   "brands": [
+    "Bactroban"
+   ],
+   "typos": [],
+   "classes": [
+    "antibiotic"
+   ],
+   "route": "topical",
+   "kind": "drug",
+   "indication": "skin wound",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "2% ointment",
+     "amount": 0,
+     "unit": "",
+     "per_day": 3,
+     "frequency": "to the wound three times daily"
+    }
+   ]
+  },
+  {
+   "key": "valacyclovir (oral)",
+   "ingredients": [
+    "valacyclovir"
+   ],
+   "generic": "valacyclovir",
+   "other_names": [],
+   "brands": [
+    "Valtrex"
+   ],
+   "typos": [],
+   "classes": [
+    "antiviral"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "cold sore prevention",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "500 mg",
+     "amount": 500,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "entecavir (oral)",
+   "ingredients": [
+    "entecavir"
+   ],
+   "generic": "entecavir",
+   "other_names": [],
+   "brands": [
+    "Baraclude"
+   ],
+   "typos": [],
+   "classes": [
+    "antiviral"
+   ],
+   "route": "oral",
+   "kind": "drug",
+   "indication": "chronic hepatitis B",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "0.5 mg",
+     "amount": 0.5,
+     "unit": "mg",
+     "per_day": 1,
+     "frequency": "once daily"
+    }
+   ]
+  },
+  {
+   "key": "filgrastim (subcutaneous)",
+   "ingredients": [
+    "filgrastim"
+   ],
+   "generic": "filgrastim",
+   "other_names": [],
+   "brands": [
+    "Neupogen",
+    "Zarxio"
+   ],
+   "typos": [],
+   "classes": [
+    "growth_factor",
+    "g_csf"
+   ],
+   "route": "subcutaneous",
+   "kind": "drug",
+   "indication": "low white cell count after earlier chemotherapy",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "480 mcg",
+     "amount": 480,
+     "unit": "mcg",
+     "per_day": 0,
+     "frequency": "one injection"
+    }
+   ]
+  },
+  {
+   "key": "pegfilgrastim (subcutaneous)",
+   "ingredients": [
+    "pegfilgrastim"
+   ],
+   "generic": "pegfilgrastim",
+   "other_names": [],
+   "brands": [
+    "Neulasta"
+   ],
+   "typos": [],
+   "classes": [
+    "growth_factor",
+    "g_csf"
+   ],
+   "route": "subcutaneous",
+   "kind": "drug",
+   "indication": "low white cell count after earlier chemotherapy",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "6 mg",
+     "amount": 6,
+     "unit": "mg",
+     "per_day": 0,
+     "frequency": "one injection"
+    }
+   ]
+  },
+  {
+   "key": "epoetin alfa (subcutaneous)",
+   "ingredients": [
+    "epoetin alfa"
+   ],
+   "generic": "epoetin alfa",
+   "other_names": [],
+   "brands": [
+    "Procrit",
+    "Retacrit"
+   ],
+   "typos": [],
+   "classes": [
+    "growth_factor",
+    "erythropoiesis_stimulating_agent"
+   ],
+   "route": "subcutaneous",
+   "kind": "drug",
+   "indication": "anemia",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "40,000 units",
+     "amount": 40000,
+     "unit": "units",
+     "per_day": 0,
+     "frequency": "once a week"
+    }
+   ]
+  },
+  {
+   "key": "darbepoetin alfa (subcutaneous)",
+   "ingredients": [
+    "darbepoetin alfa"
+   ],
+   "generic": "darbepoetin alfa",
+   "other_names": [],
+   "brands": [
+    "Aranesp"
+   ],
+   "typos": [],
+   "classes": [
+    "growth_factor",
+    "erythropoiesis_stimulating_agent"
+   ],
+   "route": "subcutaneous",
+   "kind": "drug",
+   "indication": "anemia",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "200 mcg",
+     "amount": 200,
+     "unit": "mcg",
+     "per_day": 0,
+     "frequency": "every 2 weeks"
+    }
+   ]
+  },
+  {
+   "key": "measles, mumps and rubella vaccine",
+   "ingredients": [
+    "measles, mumps and rubella vaccine"
+   ],
+   "generic": "MMR vaccine",
+   "other_names": [],
+   "brands": [
+    "M-M-R II",
+    "Priorix"
+   ],
+   "typos": [],
+   "classes": [
+    "vaccine",
+    "live_vaccine"
+   ],
+   "route": "subcutaneous",
+   "kind": "vaccine",
+   "indication": "immunization",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 dose",
+     "amount": 1,
+     "unit": "dose",
+     "per_day": 0,
+     "frequency": "given once"
+    }
+   ]
+  },
+  {
+   "key": "varicella vaccine",
+   "ingredients": [
+    "varicella vaccine"
+   ],
+   "generic": "chickenpox (varicella) vaccine",
+   "other_names": [],
+   "brands": [
+    "Varivax"
+   ],
+   "typos": [],
+   "classes": [
+    "vaccine",
+    "live_vaccine"
+   ],
+   "route": "subcutaneous",
+   "kind": "vaccine",
+   "indication": "immunization",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 dose",
+     "amount": 1,
+     "unit": "dose",
+     "per_day": 0,
+     "frequency": "given once"
+    }
+   ]
+  },
+  {
+   "key": "influenza vaccine, live intranasal",
+   "ingredients": [
+    "influenza vaccine, live intranasal"
+   ],
+   "generic": "nasal spray flu vaccine",
+   "other_names": [],
+   "brands": [
+    "FluMist"
+   ],
+   "typos": [],
+   "classes": [
+    "vaccine",
+    "live_vaccine"
+   ],
+   "route": "intranasal",
+   "kind": "vaccine",
+   "indication": "immunization",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 dose",
+     "amount": 1,
+     "unit": "dose",
+     "per_day": 0,
+     "frequency": "given once"
+    }
+   ]
+  },
+  {
+   "key": "yellow fever vaccine",
+   "ingredients": [
+    "yellow fever vaccine"
+   ],
+   "generic": "yellow fever vaccine",
+   "other_names": [],
+   "brands": [
+    "YF-Vax"
+   ],
+   "typos": [],
+   "classes": [
+    "vaccine",
+    "live_vaccine"
+   ],
+   "route": "subcutaneous",
+   "kind": "vaccine",
+   "indication": "travel",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 dose",
+     "amount": 1,
+     "unit": "dose",
+     "per_day": 0,
+     "frequency": "given once"
+    }
+   ]
+  },
+  {
+   "key": "typhoid vaccine, live oral",
+   "ingredients": [
+    "typhoid vaccine, live oral"
+   ],
+   "generic": "oral typhoid vaccine",
+   "other_names": [],
+   "brands": [
+    "Vivotif"
+   ],
+   "typos": [],
+   "classes": [
+    "vaccine",
+    "live_vaccine"
+   ],
+   "route": "oral",
+   "kind": "vaccine",
+   "indication": "travel",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 dose",
+     "amount": 1,
+     "unit": "dose",
+     "per_day": 0,
+     "frequency": "given once"
+    }
+   ]
+  },
+  {
+   "key": "influenza vaccine, inactivated",
+   "ingredients": [
+    "influenza vaccine, inactivated"
+   ],
+   "generic": "flu shot",
+   "other_names": [],
+   "brands": [
+    "Fluzone High-Dose",
+    "Flucelvax"
+   ],
+   "typos": [],
+   "classes": [
+    "vaccine",
+    "non_live_vaccine"
+   ],
+   "route": "intramuscular",
+   "kind": "vaccine",
+   "indication": "immunization",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 dose",
+     "amount": 1,
+     "unit": "dose",
+     "per_day": 0,
+     "frequency": "given once"
+    }
+   ]
+  },
+  {
+   "key": "covid-19 mrna vaccine",
+   "ingredients": [
+    "covid-19 mrna vaccine"
+   ],
+   "generic": "COVID-19 vaccine",
+   "other_names": [],
+   "brands": [
+    "Comirnaty",
+    "Spikevax"
+   ],
+   "typos": [],
+   "classes": [
+    "vaccine",
+    "non_live_vaccine"
+   ],
+   "route": "intramuscular",
+   "kind": "vaccine",
+   "indication": "immunization",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 dose",
+     "amount": 1,
+     "unit": "dose",
+     "per_day": 0,
+     "frequency": "given once"
+    }
+   ]
+  },
+  {
+   "key": "zoster vaccine, recombinant",
+   "ingredients": [
+    "zoster vaccine, recombinant"
+   ],
+   "generic": "shingles vaccine (recombinant)",
+   "other_names": [],
+   "brands": [
+    "Shingrix"
+   ],
+   "typos": [],
+   "classes": [
+    "vaccine",
+    "non_live_vaccine"
+   ],
+   "route": "intramuscular",
+   "kind": "vaccine",
+   "indication": "immunization",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 dose",
+     "amount": 1,
+     "unit": "dose",
+     "per_day": 0,
+     "frequency": "given once"
+    }
+   ]
+  },
+  {
+   "key": "pneumococcal conjugate vaccine",
+   "ingredients": [
+    "pneumococcal conjugate vaccine"
+   ],
+   "generic": "pneumonia vaccine",
+   "other_names": [],
+   "brands": [
+    "Prevnar 20"
+   ],
+   "typos": [],
+   "classes": [
+    "vaccine",
+    "non_live_vaccine"
+   ],
+   "route": "intramuscular",
+   "kind": "vaccine",
+   "indication": "immunization",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 dose",
+     "amount": 1,
+     "unit": "dose",
+     "per_day": 0,
+     "frequency": "given once"
+    }
+   ]
+  },
+  {
+   "key": "tetanus, diphtheria and pertussis vaccine",
+   "ingredients": [
+    "tetanus, diphtheria and pertussis vaccine"
+   ],
+   "generic": "Tdap vaccine",
+   "other_names": [],
+   "brands": [
+    "Boostrix"
+   ],
+   "typos": [],
+   "classes": [
+    "vaccine",
+    "non_live_vaccine"
+   ],
+   "route": "intramuscular",
+   "kind": "vaccine",
+   "indication": "immunization",
+   "background": false,
+   "men_only": false,
+   "sigs": [
+    {
+     "dose": "1 dose",
+     "amount": 1,
+     "unit": "dose",
+     "per_day": 0,
+     "frequency": "given once"
+    }
+   ]
+  }
+ ]
+}

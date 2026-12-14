@@ -1,0 +1,1881 @@
+{
+ "about": "Medication rules of real trials, written out so that code can apply them. Each rule is an ordered list of clauses read from one eligibility criterion (kept verbatim in criterion_text); the first clause that fits a medication decides. Built by scripts/build_rules.py, where the format is explained. This file is the study's answer key and is never shown to the agents.",
+ "trials": [
+  {
+   "nct": "NCT04104607",
+   "set": "test",
+   "avoid_classes": [],
+   "avoid_ingredients": [
+    "warfarin:1"
+   ],
+   "include_ingredients": [],
+   "note": "low-dose warfarin (1 mg a day) is left out: whether it counts as therapeutic anticoagulation can be argued",
+   "rules": [
+    {
+     "criterion": "E10",
+     "label": "therapeutic anticoagulation",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "anticoagulant"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "therapeutic anticoagulation"
+      }
+     ],
+     "look_alikes": [
+      "aspirin (oral)",
+      "clopidogrel (oral)"
+     ],
+     "rule_id": "NCT04104607-E10",
+     "criterion_text": "Therapeutic anticoagulation therapy"
+    }
+   ],
+   "title": "The Bispecific PSMAxCD3 Antibody CC-1 in Patients with Castration Resistant Prostate Carcinoma",
+   "n_criteria": 26,
+   "sex": "MALE"
+  },
+  {
+   "nct": "NCT04606446",
+   "set": "dev",
+   "avoid_classes": [],
+   "avoid_ingredients": [
+    "warfarin:1"
+   ],
+   "include_ingredients": [],
+   "note": "low-dose warfarin (1 mg a day) is left out: whether it counts as therapeutic anticoagulation can be argued",
+   "rules": [
+    {
+     "criterion": "E6",
+     "label": "therapeutic anticoagulation with exceptions",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "low_molecular_weight_heparin"
+        ]
+       },
+       "outcome": "allowed",
+       "why": "low molecular weight heparin is allowed"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "vitamin_k_antagonist",
+         "factor_xa_inhibitor"
+        ]
+       },
+       "outcome": "review",
+       "why": "may be allowed following discussion with the Sponsor"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "anticoagulant"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "therapeutic anticoagulation"
+      }
+     ],
+     "look_alikes": [
+      "aspirin (oral)"
+     ],
+     "rule_id": "NCT04606446-E6",
+     "criterion_text": "Therapeutic anticoagulation. However, low molecular weight heparin is allowed. Vitamin K antagonists or factor Xa inhibitors may be allowed following discussion with the Sponsor."
+    }
+   ],
+   "title": "Study of PF-07248144 in Advanced or Metastatic Solid Tumors",
+   "n_criteria": 26,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT05521698",
+   "set": "dev",
+   "avoid_classes": [],
+   "avoid_ingredients": [
+    "finasteride"
+   ],
+   "include_ingredients": [],
+   "note": "E1 excludes 5-alpha reductase inhibitors taken within 6 months, so finasteride is left out",
+   "rules": [
+    {
+     "criterion": "E2",
+     "label": "coumarin anticoagulants only",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "vitamin_k_antagonist"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "a coumarin derivative anticoagulant"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT05521698-E2",
+     "criterion_text": "Participants taking Coumarin derivative anticoagulation (e.g., warfarin). Other anticoagulation medications are allowed."
+    }
+   ],
+   "title": "A Randomized Trial of Bicalutamide in Non-Muscle Invasive Bladder Cancer",
+   "n_criteria": 25,
+   "sex": "MALE"
+  },
+  {
+   "nct": "NCT06866964",
+   "set": "dev",
+   "avoid_classes": [],
+   "avoid_ingredients": [
+    "warfarin:1",
+    "aspirin"
+   ],
+   "include_ingredients": [],
+   "note": "low-dose warfarin (1 mg a day) is left out: whether it counts as anticoagulation therapy can be argued; aspirin is left out because it is both an antiplatelet drug and an NSAID, and E3 treats the two differently",
+   "rules": [
+    {
+     "criterion": "E3",
+     "label": "anticoagulant or antiplatelet therapy",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "nsaid"
+        ]
+       },
+       "outcome": "allowed",
+       "why": "NSAID use for pain is allowed"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "anticoagulant",
+         "antiplatelet"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "anticoagulant or antiplatelet therapy"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06866964-E3",
+     "criterion_text": "Currently taking anticoagulation or antiplatelet therapy. Non-steroidal anti-inflammatory drug (NSAID) use for pain is allowed"
+    }
+   ],
+   "title": "A Single-arm, Phase II Clinical Trial of ASPIRin to prEvent Venous Thromboembolism in Patients With Advanced Germ Cell Tumors Receiving Chemotherapy",
+   "n_criteria": 13,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT05519241",
+   "set": "test",
+   "avoid_classes": [
+    "nsaid",
+    "p2y12_inhibitor",
+    "antibiotic"
+   ],
+   "avoid_ingredients": [
+    "omega-3 fatty acids"
+   ],
+   "include_ingredients": [],
+   "note": "NSAIDs are allowed only if stopped the day before therapy; other antiplatelets are not named; E9 concerns antibiotics for an infection; fish oil is left out because E7's class is open (\"medications that affect coagulation, such as\") and fish oil can be counted in it",
+   "rules": [
+    {
+     "criterion": "E7",
+     "label": "medications that affect coagulation",
+     "clauses": [
+      {
+       "match": {
+        "ingredients_any": [
+         "aspirin"
+        ]
+       },
+       "when": {
+        "daily_dose_lte": 81
+       },
+       "outcome": "allowed",
+       "why": "aspirin 81 mg once daily is allowed"
+      },
+      {
+       "match": {
+        "ingredients_any": [
+         "aspirin"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "aspirin above 81 mg a day"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "anticoagulant"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "an anticoagulant named in the criterion"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT05519241-E7",
+     "criterion_text": "Patient taking medications that affect coagulation, such as aspirin (aspirin 81 mg oral once daily is allowed), Coumadin/Warfarin, heparin, low molecular weight heparin, direct thrombin inhibitors, and direct factor Xa inhibitors. Other nonsteroidal anti-inflammatory drugs (NSAIDs) are allowed as long as they are discontinued the day before therapy."
+    }
+   ],
+   "title": "A Phase I Intravesical PPM Therapy for NMIBC",
+   "n_criteria": 25,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT03866382",
+   "set": "test",
+   "avoid_classes": [
+    "glucocorticoid",
+    "immunosuppressant",
+    "antibiotic",
+    "antiviral"
+   ],
+   "avoid_ingredients": [
+    "primidone",
+    "finasteride"
+   ],
+   "include_ingredients": [
+    "dexamethasone",
+    "clarithromycin",
+    "azithromycin",
+    "rifampin",
+    "fluconazole"
+   ],
+   "note": "another criterion ties steroids or immunosuppressants to a disease or a discretion clause; antibiotic courses raise the infection criterion; primidone turns into phenobarbital, which I31 names; finasteride is left out because I26 restricts hormonal therapy without saying which",
+   "rules": [
+    {
+     "criterion": "I30",
+     "label": "warfarin",
+     "clauses": [
+      {
+       "match": {
+        "ingredients_any": [
+         "warfarin"
+        ]
+       },
+       "when": {
+        "daily_dose_lte": 1
+       },
+       "outcome": "allowed",
+       "why": "low-dose warfarin (1 mg a day or less) is permitted"
+      },
+      {
+       "match": {
+        "ingredients_any": [
+         "warfarin"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "warfarin above 1 mg a day"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "factor_xa_inhibitor",
+         "direct_thrombin_inhibitor",
+         "low_molecular_weight_heparin"
+        ]
+       },
+       "outcome": "allowed",
+       "why": "thrombin and factor Xa inhibitors and low molecular weight heparin are permitted"
+      }
+     ],
+     "look_alikes": [
+      "aspirin (oral)"
+     ],
+     "rule_id": "NCT03866382-I30",
+     "criterion_text": "No concomitant treatment with warfarin. Aspirin (up to 325 mg/day), thrombin or factor Xa inhibitors, low-dose warfarin (=< 1 mg/day), prophylactic and therapeutic low molecular weight heparin (LMWH) are permitted"
+    },
+    {
+     "criterion": "I31",
+     "label": "strong CYP3A4 inducers and inhibitors",
+     "clauses": [
+      {
+       "match": {
+        "ingredients_any": [
+         "dexamethasone",
+         "phenytoin",
+         "carbamazepine",
+         "rifampin",
+         "phenobarbital",
+         "st. john's wort"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "named in the criterion as a strong CYP3A4 inducer"
+      },
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "CYP3A",
+          "role": "inducer",
+          "strengths": [
+           "strong"
+          ]
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "a strong CYP3A inducer in FDA's table"
+      },
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "CYP3A",
+          "role": "inhibitor",
+          "strengths": [
+           "strong"
+          ]
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "a strong CYP3A inhibitor in FDA's table"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT03866382-I31",
+     "criterion_text": "No chronic concomitant treatment with strong CYP3A4 inducers (e.g., dexamethasone, phenytoin, carbamazepine, rifampin, rifabutin, rifapentine, phenobarbital, and St. John's wort) or strong CYP3A4 inhibitors: Because the lists of these agents are constantly changing, it is important to regularly consult medical reference texts such as the Physicians' Desk Reference may also provide this information. As part of the enrollment/informed consent procedures, the patient will be counseled on the risk of interactions with other agents, and what to do if new medications need to be prescribed or if the patient is considering a new over-the-counter medicine or herbal product"
+    }
+   ],
+   "title": "Testing the Effectiveness of Two Immunotherapy Drugs (Nivolumab and Ipilimumab) With One Anti-cancer Targeted Drug (Cabozantinib) for Rare Genitourinary Tumors",
+   "n_criteria": 40,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT05361798",
+   "set": "test",
+   "avoid_classes": [
+    "anticoagulant",
+    "growth_factor"
+   ],
+   "avoid_ingredients": [
+    "finasteride"
+   ],
+   "include_ingredients": [],
+   "note": "I10 sets clotting-test limits, I6 forbids growth-factor support, E2 leaves finasteride to the investigator",
+   "rules": [
+    {
+     "criterion": "E4",
+     "label": "live vaccine within 30 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 30
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 30 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT05361798-E4",
+     "criterion_text": "Live vaccine therapies for the prevention of infectious disease within 30 days prior to treatment administration. Seasonal flu vaccines that do not contain a live virus are permitted. Locally approved COVID vaccines are permitted."
+    },
+    {
+     "criterion": "E9",
+     "label": "systemic steroids above 10 mg or immunosuppressants",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "a steroid that is not taken systemically"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "pred_eq_gt": 10
+       },
+       "outcome": "prohibited",
+       "why": "a systemic corticosteroid above 10 mg of prednisone a day or its equivalent"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "immunosuppressant"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "an immunosuppressive medication"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT05361798-E9",
+     "criterion_text": "Participants requiring requiring systemic corticosteroids (>10 mg daily prednisone equivalent) or immunosuppressive medications except inhaled steroids and adrenal replacement steroid doses up to 10 mg daily prednisone equivalents are permitted in the absence of active autoimmune disease. Participants with a history of autoimmunity that has not required systemic immunosuppressive therapy or dose not threaten vital organ function including CN, heart, lungs, kidneys, skin and GI track will be allowed"
+    }
+   ],
+   "title": "A Phase II Study Evaluating T-Cell Clonality After Stereotactic Body Radiation Therapy Alone and in Combination With the Immunocytokine PDS01ADC in Localized High and Intermediate Risk Prostate Cancer Treated With Androgen Deprivation Therapy",
+   "n_criteria": 24,
+   "sex": "MALE"
+  },
+  {
+   "nct": "NCT06172478",
+   "set": "dev",
+   "avoid_classes": [],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "",
+   "rules": [
+    {
+     "criterion": "E6",
+     "label": "systemic steroids above 10 mg or immunosuppressants",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "a steroid that is not taken systemically"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "pred_eq_gt": 10
+       },
+       "outcome": "prohibited",
+       "why": "a systemic corticosteroid above 10 mg of prednisone a day or its equivalent"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "immunosuppressant"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "an immunosuppressive medication"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06172478-E6",
+     "criterion_text": "Is receiving chronic systemic corticosteroids dosed at >10 mg prednisone daily or equivalent anti-inflammatory activity or any form of immunosuppressive therapy prior to Cycle 1 Day 1.: Participants who require use of bronchodilators, inhaled or topical steroids, or local steroid injections may be included in the study."
+    }
+   ],
+   "title": "A Study of HER3-DXd in Subjects With Locally Advanced or Metastatic Solid Tumors",
+   "n_criteria": 16,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT06764095",
+   "set": "test",
+   "avoid_classes": [],
+   "avoid_ingredients": [
+    "typhoid vaccine, live oral"
+   ],
+   "include_ingredients": [],
+   "note": "the criterion says live virus vaccine, and the oral typhoid vaccine is a live bacterial one, so it is left out",
+   "rules": [
+    {
+     "criterion": "E20",
+     "label": "live vaccine within 30 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 30
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 30 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06764095-E20",
+     "criterion_text": "Received a live virus vaccine within 30 days of planned start of study treatment"
+    },
+    {
+     "criterion": "E26",
+     "label": "systemic steroids above 10 mg or immunosuppressants",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "a steroid that is not taken systemically"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "pred_eq_gt": 10
+       },
+       "outcome": "prohibited",
+       "why": "a systemic corticosteroid above 10 mg of prednisone a day or its equivalent"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "immunosuppressant"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "an immunosuppressive medication"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06764095-E26",
+     "criterion_text": "Participants who require immunosuppressive medications including but not limited to systemic corticosteroid at doses > 10 mg/day of prednisone or its equivalence, methotrexate, cyclosporine, azathioprine, and TNF alpha blockers. Use of immunosuppressive medications for the management of immune related adverse events, infusion related reactions, or in participants with contrast allergies is acceptable. Use of inhaled, topical, and intranasal corticosteroids are permitted"
+    }
+   ],
+   "title": "Enfortumab Vedotin and Pembrolizumab With Cystectomy and/or Ureterectomy for Locally Advanced or Metastatic Bladder and Upper Urothelial Tract Cancer, CAST-AI Trial",
+   "n_criteria": 49,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT05665361",
+   "set": "dev",
+   "avoid_classes": [
+    "calcineurin_inhibitor",
+    "antibiotic",
+    "antiviral"
+   ],
+   "avoid_ingredients": [
+    "phenobarbital",
+    "primidone"
+   ],
+   "include_ingredients": [
+    "clarithromycin",
+    "azithromycin",
+    "rifampin",
+    "fluconazole"
+   ],
+   "note": "E8 names its immunosuppressants, so the ones it does not name are left out; stopped CYP3A drugs are left out because E12 counts half-lives; phenobarbital is a moderate inducer in FDA's table but a strong one in older references",
+   "rules": [
+    {
+     "criterion": "E8",
+     "label": "systemic steroids above 10 mg or named immunosuppressants",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "a steroid that is not taken systemically"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "pred_eq_gt": 10
+       },
+       "outcome": "prohibited",
+       "why": "a systemic corticosteroid above 10 mg of prednisone a day or its equivalent"
+      },
+      {
+       "match": {
+        "ingredients_any": [
+         "azathioprine",
+         "methotrexate",
+         "mycophenolate",
+         "sirolimus"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "named in the criterion"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "anti_tnf"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "an anti-TNF agent"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT05665361-E8",
+     "criterion_text": "Participants receiving systemic corticosteroids at doses equivalent > 10 mg/daily of prednisone, cyclophosphamide, azathioprine, methotrexate, mycophenolate mofetil, sirolimus, thalidomide, or anti-tumor necrosis factor [anti-TNF] agents. Note: participants on steroids through a route known to result in minimal systemic exposure (topical, intranasal, intro-ocular, or inhalation) are eligible"
+    },
+    {
+     "criterion": "E12",
+     "label": "strong CYP3A inhibitors and inducers",
+     "clauses": [
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "CYP3A",
+          "role": "inhibitor",
+          "strengths": [
+           "strong"
+          ]
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "a strong CYP3A inhibitor in FDA's table"
+      },
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "CYP3A",
+          "role": "inducer",
+          "strengths": [
+           "strong"
+          ]
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "a strong CYP3A inducer in FDA's table"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT05665361-E12",
+     "criterion_text": "Participants taking medications that are strong inhibitors or inducers of CYP3A (https://www.fda.gov/drugs/drug-interactions-labeling/drug-development-and-druginteractions-table-substrates-inhibitors-and-inducers#table3-2) within 21 days or 5 half-lives of the agent (whichever is shorter) prior to initiation of study therapy"
+    },
+    {
+     "criterion": "E13",
+     "label": "herbal supplements within 14 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "herbal_supplement"
+        ]
+       },
+       "when": {
+        "within_days": 14
+       },
+       "outcome": "prohibited",
+       "why": "a herbal supplement within 14 days"
+      }
+     ],
+     "look_alikes": [
+      "omega-3 fatty acids (oral)",
+      "melatonin (oral)",
+      "cholecalciferol (oral)"
+     ],
+     "rule_id": "NCT05665361-E13",
+     "criterion_text": "Participants taking any herbal supplements within 14 days prior to initiation of study therapy"
+    }
+   ],
+   "title": "Palbociclib and Sasanlimab for the Treatment of Advanced Clear Cell Renal Cell Carcinoma (ccRCC) or Papillary Renal Cell Carcinoma (pRCC)",
+   "n_criteria": 31,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT07383441",
+   "set": "test",
+   "avoid_classes": [],
+   "avoid_ingredients": [
+    "hydrocortisone"
+   ],
+   "include_ingredients": [
+    "amoxicillin",
+    "cephalexin",
+    "nitrofurantoin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "mupirocin",
+    "valacyclovir"
+   ],
+   "note": "I7 and I8 treat adrenal replacement doses separately",
+   "rules": [
+    {
+     "criterion": "I5",
+     "label": "over-the-counter probiotics",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "vitamin_or_mineral"
+        ]
+       },
+       "outcome": "allowed",
+       "why": "vitamin and mineral supplements are permitted"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "probiotic"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "an over-the-counter probiotic supplement"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07383441-I5",
+     "criterion_text": "Participants must not plan to take any over the counter probiotic supplements at time of study registration and while on protocol treatment: NOTE: Vitamin and electrolyte or mineral supplements are permitted"
+    },
+    {
+     "criterion": "I8",
+     "label": "systemic steroids above 10 mg",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "a steroid that is not taken systemically"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "pred_eq_gt": 10
+       },
+       "outcome": "prohibited",
+       "why": "a systemic corticosteroid above 10 mg of prednisone a day or its equivalent"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07383441-I8",
+     "criterion_text": "Participants must not require the use of systemic corticosteroids > 10 mg/day of prednisone or its equivalent for any reason other than replacement therapy for adrenal insufficiency"
+    },
+    {
+     "criterion": "I9",
+     "label": "systemic antibiotics within 7 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "antibiotic"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "within_days": 7
+       },
+       "outcome": "prohibited",
+       "why": "a systemic antibiotic within 7 days"
+      }
+     ],
+     "look_alikes": [
+      "valacyclovir (oral)"
+     ],
+     "rule_id": "NCT07383441-I9",
+     "criterion_text": "Participants must not have received any systemic antibiotics within 7 days prior to registration: NOTE: Uncontrolled infections must be completely resolved"
+    }
+   ],
+   "title": "Adding Biotherapy or Placebo to Standard Treatment for Advanced Kidney Cancer",
+   "n_criteria": 32,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT07469683",
+   "set": "test",
+   "avoid_classes": [
+    "low_molecular_weight_heparin",
+    "vitamin_k_antagonist",
+    "non_live_vaccine",
+    "erythropoiesis_stimulating_agent"
+   ],
+   "avoid_ingredients": [
+    "aspirin:325",
+    "clarithromycin",
+    "itraconazole",
+    "ketoconazole",
+    "voriconazole",
+    "carbamazepine",
+    "phenytoin",
+    "rifampin",
+    "st. john's wort",
+    "ritonavir",
+    "phenobarbital",
+    "primidone"
+   ],
+   "include_ingredients": [
+    "fludrocortisone"
+   ],
+   "note": "E17 and E18 exclude potent CYP3A4 drugs only if they cannot be stopped; E20 sets conditions for heparins; E13 restricts COVID vaccines",
+   "rules": [
+    {
+     "criterion": "I7",
+     "label": "G-CSF within 14 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "g_csf"
+        ]
+       },
+       "when": {
+        "within_days": 14
+       },
+       "outcome": "prohibited",
+       "why": "G-CSF within 2 weeks"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07469683-I7",
+     "criterion_text": "Adequate organ functions as defined below. System organ class Laboratory test results: - Hematology; : Absolute neutrophil count (ANC) \u2265 1500 cells/\u03bcL without the support of granulocyte colony-stimulating factor (G-CSF) within 2 weeks prior to the first dose of the study intervention.; Platelet count \u2265 100,000/\u03bcL without the support of transfusion within 2 weeks prior to screening laboratory sample collection.; Hemoglobin \u2265 9 g/dL without the support of transfusion within 2 weeks prior to screening laboratory sample collection.; Coagulation; :International Normalized Ratio (INR) or Prothrombin Time (PT) \u2264 1.5 \u00d7 the upper limit of normal (ULN). If the patient is receiving anticoagulant therapy, PT shall be within the therapeutic range for the intended use of anticoagulants.; Kidney; :Estimated glomerular filtration rate (eGFR) calculated using the Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) formula. \u2265 40 mL/min/1.73 m2; Liver :Total bilirubin \u2264 1.5 \u00d7 ULN (\u2264 3 \u00d7 ULN for patients with Gilbert's syndrome), or if total bilirubin is > 1.5 \u00d7 ULN, direct bilirubin \u2264 ULN.; Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) \u2264 2.5 \u00d7 ULN (\u2264 5 \u00d7 ULN for patients with documented liver metastases).; Albumin \u2265 2.8 g/dL"
+    },
+    {
+     "criterion": "E3",
+     "label": "systemic steroids or immunosuppressants within 7 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "a steroid that is not taken systemically"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "mineralocorticoid"
+        ]
+       },
+       "outcome": "allowed",
+       "why": "mineralocorticoids are allowed"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "within_days": 7,
+        "pred_eq_lte": 10
+       },
+       "outcome": "review",
+       "why": "10 mg of prednisone a day or less may be allowed after approval by the lead institution"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "within_days": 7
+       },
+       "outcome": "prohibited",
+       "why": "a systemic corticosteroid within 7 days"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "immunosuppressant"
+        ]
+       },
+       "when": {
+        "within_days": 7
+       },
+       "outcome": "prohibited",
+       "why": "an immunosuppressant within 7 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07469683-E3",
+     "criterion_text": "Diagnosis of immunodeficiency or current use of chronic systemic corticosteroids or other immunosuppressive therapy within 7 days prior to the first administration of the study intervention. Topical (< Grade III), inhaled corticosteroids, or intra-articular corticosteroids, topical creams/lotions, mouthwashes containing corticosteroids, or mineralocorticoids (e.g., fludrocortisone) are allowed.: Note: Chronic use of \u2264 10 mg/day of prednisone or equivalent may be allowed after discussion and approval by the lead institution."
+    },
+    {
+     "criterion": "E13",
+     "label": "live vaccine within 28 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 28
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 28 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07469683-E13",
+     "criterion_text": "Live vaccine administration within 4 weeks prior to the first administration of the study intervention. Administration of non-live COVID-19 vaccines within 7 days prior to the DLT assessment is contraindicated, as vaccine-related toxicity may interfere with safety assessments."
+    },
+    {
+     "criterion": "E20",
+     "label": "therapeutic anticoagulants and antiplatelet agents",
+     "clauses": [
+      {
+       "match": {
+        "ingredients_any": [
+         "aspirin"
+        ]
+       },
+       "when": {
+        "daily_dose_lte": 100
+       },
+       "outcome": "allowed",
+       "why": "low-dose aspirin (100 mg a day or less) is acceptable"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "factor_xa_inhibitor",
+         "direct_thrombin_inhibitor"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "a thrombin or factor Xa inhibitor at a therapeutic dose"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "p2y12_inhibitor"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "an antiplatelet agent"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07469683-E20",
+     "criterion_text": "Ongoing concomitant treatment at a therapeutic dose with anticoagulants such as heparin, thrombin, or factor Xa inhibitors, or with antiplatelet agents (e.g., clopidogrel).: Low-dose aspirin (\u2264 100 mg/day), prophylactic low molecular weight heparin (LMWH), and prophylactic factor Xa inhibitors are acceptable.; Anticoagulation therapy with LMWH at a therapeutic dose is allowed in participants who have no radiologic evidence of uncontrolled brain metastases, have been on a stable dose of LMWH for at least 2 weeks prior to randomization, and have no history of thromboembolic complications or complications from anticoagulation therapy."
+    }
+   ],
+   "title": "An Open-label, Randomized Phase 2 Clinical Trial to Evaluate the Efficacy and Safety of the Combination Therapy of SLC-3010 and Axitinib Compared to Axitinib Monotherapy as a Second-line Treatment for Locally Advanced or Metastatic Clear Cell Renal Cell Carcinoma",
+   "n_criteria": 35,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT02830724",
+   "set": "dev",
+   "avoid_classes": [
+    "immunosuppressant"
+   ],
+   "avoid_ingredients": [
+    "hydrocortisone"
+   ],
+   "include_ingredients": [],
+   "note": "E5 ties immunosuppressants to autoimmune disease; replacement hydrocortisone is left out because most protocols except it",
+   "rules": [
+    {
+     "criterion": "E2",
+     "label": "any systemic steroid",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "a steroid that is not taken systemically"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "outcome": "prohibited",
+       "why": "concurrent systemic steroid therapy"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT02830724-E2",
+     "criterion_text": "Concurrent systemic steroid therapy."
+    }
+   ],
+   "title": "Administering Peripheral Blood Lymphocytes Transduced With a CD70-Binding Chimeric Antigen Receptor to People With CD70 Expressing Cancers",
+   "n_criteria": 31,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT07106827",
+   "set": "test",
+   "avoid_classes": [],
+   "avoid_ingredients": [
+    "hydrocortisone"
+   ],
+   "include_ingredients": [],
+   "note": "replacement hydrocortisone is left out because most protocols except it",
+   "rules": [
+    {
+     "criterion": "E5",
+     "label": "chronic systemic steroids or immunosuppressants",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "a steroid that is not taken systemically"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "outcome": "prohibited",
+       "why": "chronic systemic steroid therapy"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "immunosuppressant"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "an immunosuppressive medication"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07106827-E5",
+     "criterion_text": "Participant has active autoimmune disease or other medical conditions requiring chronic systemic steroid or immunosuppressive therapy"
+    }
+   ],
+   "title": "A Study of GV20-0251 in Advanced or Refractory Solid Tumors",
+   "n_criteria": 23,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT07737925",
+   "set": "test",
+   "avoid_classes": [
+    "antibiotic"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "E7 concerns antibiotics for an infection; stopped steroids are left out because the tapering clause can be read two ways",
+   "rules": [
+    {
+     "criterion": "E2",
+     "label": "systemic steroids above 10 mg or immunosuppressants",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "a steroid that is not taken systemically"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "pred_eq_gt": 10
+       },
+       "outcome": "prohibited",
+       "why": "a systemic corticosteroid above 10 mg of prednisone a day or its equivalent"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "immunosuppressant"
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "an immunosuppressive medication"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07737925-E2",
+     "criterion_text": "Requirement for chronic systemic corticosteroid therapy (prednisone dose >10 mg per day or equivalent) or any other immunosuppressive therapies (including anti-TNF\u03b1 therapies) unless stopped (with adequate tapering) within 7 days prior to dosing. Corticosteroid treatment for adverse event management as described in Section 6.1.10 is allowed."
+    }
+   ],
+   "title": "LuX: Xaluritamig in Participants With Metastatic Castrate Resistant Prostate Cancer and Suboptimal Response to Lutetium 177 Vipivotide Tetraxetan",
+   "n_criteria": 28,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT04977453",
+   "set": "dev",
+   "avoid_classes": [],
+   "avoid_ingredients": [
+    "hydrocortisone"
+   ],
+   "include_ingredients": [],
+   "note": "replacement hydrocortisone is left out because most protocols except it",
+   "rules": [
+    {
+     "criterion": "E9",
+     "label": "systemic steroids or immunosuppressants within 14 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": false
+       },
+       "outcome": "allowed",
+       "why": "a steroid that is not taken systemically"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "within_days": 14
+       },
+       "outcome": "prohibited",
+       "why": "systemic steroid therapy within 2 weeks"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "immunosuppressant"
+        ]
+       },
+       "when": {
+        "within_days": 14
+       },
+       "outcome": "prohibited",
+       "why": "an immunosuppressant within 2 weeks"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT04977453-E9",
+     "criterion_text": "Has a diagnosis of immunodeficiency or is receiving chronic systemic steroid therapy or any other form of immunosuppressive medications within 2 weeks prior to Cycle 1 Day 1."
+    },
+    {
+     "criterion": "E12",
+     "label": "live vaccine within 28 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 28
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 28 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT04977453-E12",
+     "criterion_text": "Administration of a live, attenuated vaccine within 4 weeks before Cycle 1 Day 1."
+    }
+   ],
+   "title": "GI-101/GI-101A as a Single Agent or in Combination With Pembrolizumab or Lenvatinib in Advanced Solid Tumors",
+   "n_criteria": 19,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT07218913",
+   "set": "test",
+   "avoid_classes": [
+    "glucocorticoid:local",
+    "nsaid",
+    "macrolide",
+    "salicylate"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "E4 excludes other ototoxic drugs without listing them; E3 does not say how to count local steroids",
+   "rules": [
+    {
+     "criterion": "E3",
+     "label": "chronic steroids above 5 mg for more than 21 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "pred_eq_gt": 5,
+        "duration_gt_days": 21
+       },
+       "outcome": "prohibited",
+       "why": "more than 5 mg of prednisone a day for longer than 21 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07218913-E3",
+     "criterion_text": "Chronic steroid use, defined as greater than prednisone 5 mg daily for longer than 21 days (steroids used as antiemetic during treatment is permitted)"
+    }
+   ],
+   "title": "Testing the Addition of Pedmark to Cisplatin Chemotherapy for Reducing Drug-Induced Ear Damage in Men With Stage II-III Metastatic Testicular Germ Cell Tumors",
+   "n_criteria": 32,
+   "sex": "MALE"
+  },
+  {
+   "nct": "NCT06770582",
+   "set": "test",
+   "avoid_classes": [
+    "glucocorticoid:local",
+    "immunosuppressant",
+    "antibiotic"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "I33 does not mention local steroids; I25 ties immunosuppressants to autoimmune disease; I24 concerns antibiotics",
+   "rules": [
+    {
+     "criterion": "I21",
+     "label": "live vaccine within 30 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 30
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 30 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06770582-I21",
+     "criterion_text": "No live vaccine administered within 30 days of registration. All non live vaccines (including the coronavirus disease [COVID] vaccine) are allowed at any time during the study. Timing should minimize confusion with drug-related toxicities where possible"
+    },
+    {
+     "criterion": "I33",
+     "label": "glucocorticoids above 10 mg",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "glucocorticoid"
+        ],
+        "systemic": true
+       },
+       "when": {
+        "pred_eq_gt": 10
+       },
+       "outcome": "prohibited",
+       "why": "a glucocorticoid above a physiologic dose (10 mg of prednisone or equivalent)"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06770582-I33",
+     "criterion_text": "No glucocorticoids except physiologic doses are allowed. The use of doses of corticosteroids (defined as 10 mg prednisone or equivalent) is acceptable"
+    }
+   ],
+   "title": "Testing the Addition of the Immunotherapy Drug, Pembrolizumab, to Radiation Therapy Compared to the Usual Chemotherapy Treatment During Radiation Therapy for Bladder Cancer, PARRC Trial",
+   "n_criteria": 34,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT06673329",
+   "set": "test",
+   "avoid_classes": [],
+   "avoid_ingredients": [
+    "typhoid vaccine, live oral"
+   ],
+   "include_ingredients": [],
+   "note": "the criterion says live virus vaccine, and the oral typhoid vaccine is a live bacterial one, so it is left out",
+   "rules": [
+    {
+     "criterion": "E21",
+     "label": "immunosuppressants other than steroids within 28 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "immunosuppressant"
+        ]
+       },
+       "when": {
+        "within_days": 28
+       },
+       "outcome": "prohibited",
+       "why": "an immunosuppressive agent other than steroids within 28 days"
+      }
+     ],
+     "look_alikes": [
+      "prednisone (oral)"
+     ],
+     "rule_id": "NCT06673329-E21",
+     "criterion_text": "Planned use of immunosuppressive agents other than steroids (including infliximab, vedolizumab, tocilizumab etc.) or administration of such agents within 28 days of trial initiation"
+    },
+    {
+     "criterion": "E22",
+     "label": "live vaccine within 28 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 28
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 28 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06673329-E22",
+     "criterion_text": "Administration of live-virus vaccines within 4 weeks before the first dose of brodalumab"
+    }
+   ],
+   "title": "Brodalumab in the Treatment of Immune-Related Adverse Events",
+   "n_criteria": 30,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT06041503",
+   "set": "test",
+   "avoid_classes": [
+    "glucocorticoid",
+    "immunosuppressant"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "E6 sets steroid and immunosuppressant rules that depend on how long the course was",
+   "rules": [
+    {
+     "criterion": "E9",
+     "label": "live vaccine within 30 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 30
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 30 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06041503-E9",
+     "criterion_text": "Participants who have received or will receive a live vaccine within 30 days prior to the first administration of study intervention. Seasonal flu vaccines that do not contain a live virus are permitted. Locally approved COVID-19 vaccines are permitted."
+    }
+   ],
+   "title": "Enfortumab Vedotin With or Without Pembrolizumab in Rare Genitourinary Tumors (E-VIRTUE)",
+   "n_criteria": 29,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT06971614",
+   "set": "test",
+   "avoid_classes": [
+    "glucocorticoid",
+    "immunosuppressant"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "another criterion ties steroids or immunosuppressants to a disease or a discretion clause",
+   "rules": [
+    {
+     "criterion": "E12",
+     "label": "oral or intravenous anti-herpes drugs",
+     "clauses": [
+      {
+       "match": {
+        "ingredients_any": [
+         "valacyclovir"
+        ],
+        "systemic": true
+       },
+       "outcome": "prohibited",
+       "why": "an oral anti-herpes virus drug"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06971614-E12",
+     "criterion_text": "Requiring oral or intravenous use of anti-herpes virus drugs, including but not limited to acyclovir, valaciclovir, penciclovir, famciclovir, ganciclovir, foscarnet, and cidofovir (except for those to be used locally, such as topically), during the study."
+    },
+    {
+     "criterion": "E16",
+     "label": "live vaccine within 28 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 28
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 28 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06971614-E16",
+     "criterion_text": "Having received any live attenuated vaccine within 4 weeks prior to investigational product or planning to receive such vaccines during the study."
+    }
+   ],
+   "title": "A Study of T3011 in Patients With BCG-Unresponsive NMIBC or BCG-Exposed, Chemotherapy-Unresponsive NMIBC",
+   "n_criteria": 27,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT05770037",
+   "set": "test",
+   "avoid_classes": [
+    "glucocorticoid"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "E4 mentions steroids for pneumonitis",
+   "rules": [
+    {
+     "criterion": "E13",
+     "label": "live vaccine within 28 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 28
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 28 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT05770037-E13",
+     "criterion_text": "Patients who were administered a live, attenuated vaccine within 28 days prior to enrolment, or anticipation of need for such a vaccine during alectinib treatment or within six months after the final dose of alectinib."
+    }
+   ],
+   "title": "DETERMINE Trial Treatment Arm 01: Alectinib in Adult, Paediatric and Teenage/Young Adult Patients With ALK Positive Cancers",
+   "n_criteria": 34,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT06239194",
+   "set": "dev",
+   "avoid_classes": [],
+   "avoid_ingredients": [
+    "typhoid vaccine, live oral"
+   ],
+   "include_ingredients": [],
+   "note": "the criterion says live virus vaccine, and the oral typhoid vaccine is a live bacterial one, so it is left out",
+   "rules": [
+    {
+     "criterion": "E6",
+     "label": "live vaccine within 28 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 28
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 28 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06239194-E6",
+     "criterion_text": "Receipt of a live-virus vaccination within 28 days of planned treatment start"
+    }
+   ],
+   "title": "Dose Escalation and Dose Expansion Study of MDX2001 in Patients With Advanced Solid Tumors",
+   "n_criteria": 17,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT07297667",
+   "set": "dev",
+   "avoid_classes": [
+    "glucocorticoid",
+    "immunosuppressant"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "another criterion ties steroids or immunosuppressants to a disease or a discretion clause",
+   "rules": [
+    {
+     "criterion": "E4",
+     "label": "live vaccine within 30 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 30
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 30 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07297667-E4",
+     "criterion_text": "Live attenuated vaccination administered within 30 days prior to or planned within 30 days after GCAR1 therapy."
+    }
+   ],
+   "title": "GCAR1, Chimeric Antigen Receptor (CAR) T-CELL Therapy for Relapsed/Refractory GPNMB-Expressing Solid Tumours",
+   "n_criteria": 43,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT06814496",
+   "set": "test",
+   "avoid_classes": [
+    "glucocorticoid",
+    "immunosuppressant",
+    "anticoagulant",
+    "antibiotic"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "E15 and I14 disagree on low-dose steroids; I17 leaves anticoagulants to the medical monitor; E7 concerns antibiotics",
+   "rules": [
+    {
+     "criterion": "E16",
+     "label": "live vaccine within 28 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "live_vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 28
+       },
+       "outcome": "prohibited",
+       "why": "a live vaccine within 28 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06814496-E16",
+     "criterion_text": "The following vaccines (live and live-attenuated vaccines) are excluded during the following study periods: Screening and during study treatment: Live and live-attenuated vaccines are prohibited within 28 days prior to the first dose of tarlatamab and for the duration of the study.; Live viral non-replicating vaccine (i.e., Jynneos) for Monkeypox infection is allowed during the study (except during cycle 1) in accordance with local standard of care (SOC) and institutional guidelines.; End of study treatment: Live and live-attenuated vaccines can be used when at least 60 days (5 x half-life of tarlatamab) have passed after the last dose of tarlatamab.; Other Exclusions; 1. Female subjects of childbearing potential unwilling to use protocol specified method of contraception during treatment and for an additional 60 days after the last dose of tarlatamab. Contraception methods for female subjects include:"
+    }
+   ],
+   "title": "Radiation Combined With BIspecific T-Cell Engager in DLL3 Expressing Tumors",
+   "n_criteria": 41,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT07725796",
+   "set": "test",
+   "avoid_classes": [
+    "glucocorticoid",
+    "immunosuppressant"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "E9 sets steroid rules that depend on the reason for the course",
+   "rules": [
+    {
+     "criterion": "E7",
+     "label": "any vaccine or antiviral within 14 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "vaccine"
+        ]
+       },
+       "when": {
+        "within_days": 14
+       },
+       "outcome": "prohibited",
+       "why": "a vaccine within 2 weeks"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "antiviral"
+        ]
+       },
+       "when": {
+        "within_days": 14
+       },
+       "outcome": "prohibited",
+       "why": "an antiviral agent within 2 weeks"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07725796-E7",
+     "criterion_text": "Receipt of a vaccine or anti-viral agent within 2 weeks before starting study intervention."
+    }
+   ],
+   "title": "A Phase 1 Dose-escalation Study of UGN-501 Administered Intravesically in Adult Participants With Recurrent NMIBC",
+   "n_criteria": 25,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT06995677",
+   "set": "test",
+   "avoid_classes": [
+    "antiviral"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [
+    "ritonavir",
+    "levofloxacin",
+    "azithromycin"
+   ],
+   "note": "I16 to I18 concern antiviral therapy for HIV and hepatitis",
+   "rules": [
+    {
+     "criterion": "E23",
+     "label": "CYP3A4 inhibitors and inducers; P-gp and BCRP inhibitors",
+     "clauses": [
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "CYP3A",
+          "role": "inhibitor",
+          "strengths": [
+           "moderate",
+           "strong"
+          ]
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "a moderate or strong CYP3A inhibitor in FDA's table"
+      },
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "CYP3A",
+          "role": "inducer",
+          "strengths": [
+           "moderate",
+           "strong"
+          ]
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "a moderate or strong CYP3A inducer in FDA's table"
+      },
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "P-gp",
+          "role": "inhibitor"
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "a P-gp inhibitor in FDA's table"
+      },
+      {
+       "match": {
+        "fda": [
+         {
+          "system": "BCRP",
+          "role": "inhibitor"
+         }
+        ]
+       },
+       "outcome": "prohibited",
+       "why": "a BCRP inhibitor in FDA's table"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06995677-E23",
+     "criterion_text": "Participants taking moderate and strong inhibitors and/or inducers of CYP3A4 enzyme and inhibitors of P-gp and BCRP."
+    }
+   ],
+   "title": "Efficacy and Safety of TYRA-300 in Participants With FGFR3 Altered Low Grade, Intermediate Risk Non-Muscle Invasive Bladder Cancer",
+   "n_criteria": 42,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT07197580",
+   "set": "test",
+   "avoid_classes": [
+    "glucocorticoid"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "E5 mentions steroids after radiotherapy",
+   "rules": [
+    {
+     "criterion": "E4",
+     "label": "G-CSF or erythropoietin within 28 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "g_csf",
+         "erythropoiesis_stimulating_agent"
+        ]
+       },
+       "when": {
+        "within_days": 28
+       },
+       "outcome": "prohibited",
+       "why": "G-CSF or erythropoietin within 4 weeks"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT07197580-E4",
+     "criterion_text": "has received G-CSF or erythropoietin within 4 weeks prior to laboratory evaluations at Screening"
+    }
+   ],
+   "title": "Phase 3 Study to Assess Safety and Efficacy of 177Lu-TLX250 in Advanced Relapsed or Recurrent ccRCC",
+   "n_criteria": 34,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT05287945",
+   "set": "dev",
+   "avoid_classes": [],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "",
+   "rules": [
+    {
+     "criterion": "I7",
+     "label": "G-CSF within 21 days; erythropoietin permitted",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "erythropoiesis_stimulating_agent"
+        ]
+       },
+       "outcome": "allowed",
+       "why": "erythropoietin is permitted"
+      },
+      {
+       "match": {
+        "classes_any": [
+         "g_csf"
+        ]
+       },
+       "when": {
+        "within_days": 21
+       },
+       "outcome": "prohibited",
+       "why": "growth factor stimulation within 3 weeks"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT05287945-I7",
+     "criterion_text": "Has acceptable haematologic laboratory values defined as: Neutrophils \u22651.5 \u00d7 10\\^9/L, without growth factor stimulation within 3 weeks prior to the blood test; Platelets \u2265100 \u00d7 10\\^9/L; Haemoglobin \u22655.6 mmol/L (~90 g/L). Use of erythropoietin or blood transfusions are permitted."
+    }
+   ],
+   "title": "Study of Orellanine in Metastatic Clear-Cell or Papillary Renal Cell Carcinoma",
+   "n_criteria": 22,
+   "sex": "ALL"
+  },
+  {
+   "nct": "NCT06970119",
+   "set": "test",
+   "avoid_classes": [
+    "glucocorticoid",
+    "anticonvulsant",
+    "erythropoiesis_stimulating_agent"
+   ],
+   "avoid_ingredients": [],
+   "include_ingredients": [],
+   "note": "E7 mentions steroids and anticonvulsants for brain metastases; I8 does not name erythropoietin",
+   "rules": [
+    {
+     "criterion": "I8",
+     "label": "G-CSF within 14 days",
+     "clauses": [
+      {
+       "match": {
+        "classes_any": [
+         "g_csf"
+        ]
+       },
+       "when": {
+        "within_days": 14
+       },
+       "outcome": "prohibited",
+       "why": "G-CSF within 14 days"
+      }
+     ],
+     "look_alikes": [],
+     "rule_id": "NCT06970119-I8",
+     "criterion_text": "Subjects must demonstrate adequate organ function as follows: Bone marrow reserve: Absolute neutrophil count \u22651.5\u00d710\\^9/L, platelet count \u2265100\u00d710\\^9/L, hemoglobin level \u226590g/L. No relevant supportive treatments, including blood product transfusions or granulocyte colony-stimulating factor (G-CSF), should have been administered within 14 days prior to the screening period examination.; Liver function: Total bilirubin \u22641.5\u00d7 upper limit of normal (ULN), alanine aminotransferase (ALT) and aspartate aminotransferase (AST) \u22643\u00d7ULN. In cases of liver metastasis, ALT and AST levels \u22645\u00d7ULN are acceptable.; Kidney function: Serum creatinine \u22641.5\u00d7ULN or creatinine clearance rate (CrCl) \u226560 mL/min (calculated using the Cockcroft-Gault formula). Serum albumin must be \u22653g/dL."
+    }
+   ],
+   "title": "A Multicenter, Open-label, Non-randomized Phase I/IIa Clinical Trial to Evaluate INR102 Injection in Patients With Prostate Cancer",
+   "n_criteria": 26,
+   "sex": "ALL"
+  }
+ ]
+}

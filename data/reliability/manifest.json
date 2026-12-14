@@ -1,0 +1,13 @@
+{
+  "set": "reliability",
+  "cases": 240,
+  "originals": 60,
+  "by_relation": {
+    "repeat": 60,
+    "order": 60,
+    "names": 60,
+    "one_more": 60
+  },
+  "made_by": "conmed/reliability.py from the lists of data/test/cases.jsonl and conmed/knowledge/catalog.json; no model call",
+  "written_utc": "2026-12-10T23:09:26+00:00"
+}

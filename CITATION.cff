@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it using the metadata in this file."
+title: "conmed-review-agents: concomitant-medication review for clinical trials by LLM agents, with a held-out comparison of an agent team and single agents"
+type: software
+authors:
+  - family-names: Bhattacharya
+    given-names: Samayan
+version: "2026-12-12.2"
+license: MIT
+repository-code: "https://github.com/samsy12/conmed-review-agents"
+abstract: >-
+  Tool-using LLM agents that check a clinical-trial participant's medication list against the trial's eligibility
+  criteria, and a study of whether a team of agents does that better than one agent. The team is a rule reader, a
+  medication agent and one checker per rule, run in parallel with LangGraph, with code checks that trace every alert
+  to the criterion's own words and to a lookup, and a pause for human review. On a held-out test set of 336 lists
+  from 20 trials, run once with the prompts and the code frozen beforehand, one agent with lookup tools decided 335
+  lists as the answer key has them, one agent without tools 332, and the team 309. The repository holds the code,
+  the analysis plan, the stored reviews of every run and the reports. The participants are made up and no patient
+  data is used. No person has checked the answer key. This is a research prototype and must not be used for patient
+  care.
+keywords:
+  - large language models
+  - multi-agent systems
+  - LangGraph
+  - tool calling
+  - evaluation
+  - human-in-the-loop
+  - clinical trials
+  - eligibility criteria
+  - concomitant medications

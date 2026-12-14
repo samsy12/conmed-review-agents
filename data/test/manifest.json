@@ -1,0 +1,14 @@
+{
+  "set": "test",
+  "cases": 336,
+  "trials": 20,
+  "by_kind": {
+    "prohibited": 124,
+    "missing": 49,
+    "near_miss": 120,
+    "clean": 40,
+    "discretion": 3
+  },
+  "made_by": "conmed/cases.py from data/rules/curated_rules.json and conmed/knowledge/catalog.json; no model call",
+  "written_utc": "2026-12-10T21:32:21+00:00"
+}
