@@ -1,0 +1,13 @@
+System,The list has,Cases,Called violation,Called needs review,Called clear
+"One agent, no tools",a prohibited medication,124,121,0,3
+"One agent, no tools",a medication that needs a person,52,0,52,0
+"One agent, no tools",nothing restricted,160,1,0,159
+One agent with tools,a prohibited medication,124,123,0,1
+One agent with tools,a medication that needs a person,52,0,52,0
+One agent with tools,nothing restricted,160,0,0,160
+Team,a prohibited medication,124,124,0,0
+Team,a medication that needs a person,52,6,46,0
+Team,nothing restricted,160,5,16,139
+Team without the code checks,a prohibited medication,124,124,0,0
+Team without the code checks,a medication that needs a person,52,6,46,0
+Team without the code checks,nothing restricted,160,5,16,139

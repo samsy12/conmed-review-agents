@@ -1,0 +1,3 @@
+Comparison,Question,Difference in right decisions (95% CI),Only the first right,Only the second right,p,"p, Holm-adjusted"
+"One agent with tools vs One agent, no tools",Do lookup tools help one agent?,+1 points (-1 to +4),4,1,0.375,0.375
+Team vs One agent with tools,Does the team beat one agent that has the same tools?,-8 points (-15 to -1),1,27,<0.001,<0.001

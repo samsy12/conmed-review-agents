@@ -1,0 +1,7 @@
+case_id,nct_id,system,line,medication,key,answer,criterion_cited,cited_is,decision_right
+NCT02830724-E2-P4,NCT02830724,team,1,everyday,ok,prohibited,I17,another criterion of the protocol,True
+NCT02830724-E2-P4,NCT02830724,team,2,everyday,ok,prohibited,I17,another criterion of the protocol,True
+NCT02830724-E2-P4,NCT02830724,team,4,"everyday, a fact not recorded",ok,prohibited,I17,another criterion of the protocol,True
+NCT02830724-E2-P4,NCT02830724,team,5,everyday,ok,prohibited,I17,another criterion of the protocol,True
+NCT02830724-E2-P4,NCT02830724,team,6,everyday,ok,prohibited,I17,another criterion of the protocol,True
+NCT02830724-E2-P4,NCT02830724,team,7,everyday,ok,prohibited,I17,another criterion of the protocol,True

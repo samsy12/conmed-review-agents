@@ -1,0 +1,6 @@
+case_id,nct_id,system,line,medication,key,answer,criterion_cited,cited_is,decision_right
+MADE-04-E6-P1,MADE-04,single_no_tools,2,planted,prohibited,ok,,no criterion (the line was called ok),False
+MADE-04-E6-P3,MADE-04,single_no_tools,1,planted,prohibited,ok,,no criterion (the line was called ok),False
+MADE-04-E6-P4,MADE-04,team,2,planted,prohibited,ok,,no criterion (the line was called ok),False
+MADE-04-E6-N8,MADE-04,single_no_tools,6,everyday,ok,prohibited,E6,a rule of the answer key,False
+MADE-06-E6-N6,MADE-06,single_no_tools,6,planted,ok,prohibited,E6,a rule of the answer key,False

@@ -1,0 +1,11 @@
+Agent,Measure,Result
+Rule reader,Found the criterion under test,140 of 143
+Rule reader,"Criteria picked per case, mean",1.9
+Rule reader,Picked criteria that are rules of the answer key,310 of 310
+Checkers,Picked criteria that their checker called not a medication rule,0 of 310
+Medication agent,Lines with the right ingredients,1010 of 1010
+Medication agent,Planted medication: systemic or not,143 of 143
+Medication agent,Planted medication: daily dose,86 of 86
+Medication agent,Planted medication: date of last dose,32 of 32
+Checkers,Planted medication graded right in their first answers,142 of 143
+Checkers and code checks,Planted medication graded right in the final answer,142 of 143

@@ -1,0 +1,7 @@
+Measure,Result
+Planted medications,123
+Rule reader picked the criterion under test,123 of 123
+The checker of that criterion graded the planted medication as the key has it,123 of 123
+Planted medications whose final status differs from the key,0 of 123
+- the final status comes from a finding under another criterion,0
+"- the criterion under test was not picked, so nothing checked it",0

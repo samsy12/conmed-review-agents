@@ -1,0 +1,7 @@
+{
+ "set": "reliability",
+ "model": "claude-haiku-5-5",
+ "prompt_version": "2026-12-10b",
+ "data": "data/reliability",
+ "base": "data/test"
+}

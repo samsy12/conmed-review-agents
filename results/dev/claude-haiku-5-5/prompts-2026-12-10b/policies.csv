@@ -1,0 +1,13 @@
+System,What goes to a person,Right decisions,Unsafe clears,Wrong exclusions,Lists sent to a person
+"One agent, no tools",As answered,143 of 143 (100%),0 of 70,0 of 92,19 of 143
+"One agent, no tools","Also to a person: ok at risk 0.2 or more, prohibited at risk under 0.8",142 of 143 (99%),0 of 70,0 of 92,20 of 143
+"One agent, no tools","Also to a person: ok at risk 0.1 or more, prohibited at risk under 0.9",138 of 143 (97%),0 of 70,0 of 92,24 of 143
+"One agent, no tools","By risk alone: under 0.2 ok, 0.8 or more prohibited, in between a person",141 of 143 (99%),0 of 70,1 of 92,19 of 143
+One agent with tools,As answered,143 of 143 (100%),0 of 70,0 of 92,19 of 143
+One agent with tools,"Also to a person: ok at risk 0.2 or more, prohibited at risk under 0.8",143 of 143 (100%),0 of 70,0 of 92,19 of 143
+One agent with tools,"Also to a person: ok at risk 0.1 or more, prohibited at risk under 0.9",139 of 143 (97%),0 of 70,0 of 92,23 of 143
+One agent with tools,"By risk alone: under 0.2 ok, 0.8 or more prohibited, in between a person",143 of 143 (100%),0 of 70,0 of 92,19 of 143
+Team,As answered,143 of 143 (100%),0 of 70,0 of 92,19 of 143
+Team,"Also to a person: ok at risk 0.2 or more, prohibited at risk under 0.8",141 of 143 (99%),0 of 70,0 of 92,21 of 143
+Team,"Also to a person: ok at risk 0.1 or more, prohibited at risk under 0.9",125 of 143 (87%),0 of 70,0 of 92,37 of 143
+Team,"By risk alone: under 0.2 ok, 0.8 or more prohibited, in between a person",139 of 143 (97%),0 of 70,2 of 92,19 of 143

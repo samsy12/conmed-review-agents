@@ -1,0 +1,13 @@
+,Alerts,Wrong alerts (the medication is not prohibited),Right alerts
+Sent back to its checker by the guardrail,1,0,1
+- corrected by the checker: the alert stands,1,0,1
+- taken back by the checker: sent to a person,0,0,0
+- not corrected: left to the gate,0,0,0
+Checked by the gate on the merged answer,136,12,124
+- passed every check,136,12,124
+- sent to a person,0,0,0
+  - Quote is not the criterion's words,0,0,0
+"  - Drug not looked up, and not named by the criterion",0,0,0
+  - FDA's table does not list the drug that way,0,0,0
+  - Quote says systemic; product is not,0,0,0
+  - Stated number differs from the computed one,0,0,0

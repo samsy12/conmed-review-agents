@@ -1,0 +1,10 @@
+System,Risk used,Send to a person at risk of,Medications sent,Prohibited medications caught
+"One agent, no tools",as stated,0.05 or more,89 of 880 (10%),51 of 51
+"One agent, no tools",as stated,0.2 or more,52 of 880 (6%),51 of 51
+"One agent, no tools",as stated,0.5 or more,51 of 880 (6%),51 of 51
+One agent with tools,as stated,0.05 or more,77 of 880 (9%),51 of 51
+One agent with tools,as stated,0.2 or more,51 of 880 (6%),51 of 51
+One agent with tools,as stated,0.5 or more,51 of 880 (6%),51 of 51
+Team,as stated,0.05 or more,112 of 880 (13%),51 of 51
+Team,as stated,0.2 or more,59 of 880 (7%),51 of 51
+Team,as stated,0.5 or more,56 of 880 (6%),51 of 51

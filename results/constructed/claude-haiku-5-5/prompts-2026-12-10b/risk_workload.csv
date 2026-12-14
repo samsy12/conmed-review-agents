@@ -1,0 +1,10 @@
+System,Risk used,Send to a person at risk of,Medications sent,Prohibited medications caught
+"One agent, no tools",recalibrated on the development set,0.05 or more,56 of 987 (6%),53 of 55
+"One agent, no tools",recalibrated on the development set,0.2 or more,55 of 987 (6%),53 of 55
+"One agent, no tools",recalibrated on the development set,0.5 or more,55 of 987 (6%),53 of 55
+One agent with tools,recalibrated on the development set,0.05 or more,55 of 987 (6%),55 of 55
+One agent with tools,recalibrated on the development set,0.2 or more,55 of 987 (6%),55 of 55
+One agent with tools,recalibrated on the development set,0.5 or more,55 of 987 (6%),55 of 55
+Team,recalibrated on the development set,0.05 or more,54 of 987 (5%),54 of 55
+Team,recalibrated on the development set,0.2 or more,54 of 987 (5%),54 of 55
+Team,recalibrated on the development set,0.5 or more,54 of 987 (5%),54 of 55

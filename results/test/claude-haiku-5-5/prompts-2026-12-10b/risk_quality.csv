@@ -1,0 +1,7 @@
+System,Risk,Medications,Prohibited,Brier score,Calibration error (ECE),AUROC,Risks given by the model
+"One agent, no tools",as stated,2082,124,0.002,0.022,0.999,100%
+"One agent, no tools",recalibrated on the development set,2082,124,0.002,0.002,0.988,100%
+One agent with tools,as stated,2082,124,0.001,0.021,1.000,100%
+One agent with tools,recalibrated on the development set,2082,124,0.001,0.001,0.996,100%
+Team,as stated,2082,124,0.008,0.041,1.000,26%
+Team,recalibrated on the development set,2082,124,0.002,0.001,1.000,26%

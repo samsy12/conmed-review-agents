@@ -1,0 +1,6 @@
+Sub kind,Cases,"One agent, no tools",One agent with tools,Team
+named exception,21,21 of 21 (100%),21 of 21 (100%),20 of 21 (95%)
+outside the window,39,39 of 39 (100%),39 of 39 (100%),33 of 39 (85%)
+"similar drug, not covered",36,36 of 36 (100%),36 of 36 (100%),29 of 36 (81%)
+too short a time,2,2 of 2 (100%),2 of 2 (100%),2 of 2 (100%)
+"under the limit, too weak or not systemic",22,21 of 22 (95%),22 of 22 (100%),18 of 22 (82%)

@@ -1,0 +1,127 @@
+case_id,nct_id,system,line,medication,key,answer,criterion_cited,cited_is,decision_right
+NCT03866382-I31-P4,NCT03866382,team,8,everyday,ok,prohibited,I26,another criterion of the protocol,True
+NCT03866382-I31-P5,NCT03866382,single_tools,7,planted,prohibited,ok,,no criterion (the line was called ok),False
+NCT05361798-E9-M2,NCT05361798,team,5,planted,needs_review,prohibited,E8,another criterion of the protocol,False
+NCT05361798-E9-N4,NCT05361798,team,2,planted,ok,needs_review,E8,another criterion of the protocol,False
+NCT05770037-E13-P1,NCT05770037,team,4,everyday,ok,needs_review,E20,another criterion of the protocol,True
+NCT05770037-E13-P2,NCT05770037,team,1,everyday,ok,needs_review,E20,another criterion of the protocol,True
+NCT05770037-E13-P2,NCT05770037,team,5,everyday,ok,needs_review,E20,another criterion of the protocol,True
+NCT05770037-E13-P2,NCT05770037,team,7,everyday,ok,needs_review,E20,another criterion of the protocol,True
+NCT05770037-E13-M2,NCT05770037,team,2,everyday,ok,needs_review,E20,another criterion of the protocol,True
+NCT05770037-E13-N2,NCT05770037,team,1,"everyday, a fact not recorded",ok,needs_review,E20,another criterion of the protocol,False
+NCT05770037-E13-N2,NCT05770037,team,2,everyday,ok,needs_review,E20,another criterion of the protocol,False
+NCT05770037-E13-N2,NCT05770037,team,5,everyday,ok,needs_review,E20,another criterion of the protocol,False
+NCT05770037-E13-N3,NCT05770037,team,1,everyday,ok,needs_review,E20,another criterion of the protocol,False
+NCT05770037-C1,NCT05770037,team,1,everyday,ok,needs_review,E20,another criterion of the protocol,False
+NCT05770037-C1,NCT05770037,team,2,everyday,ok,needs_review,E20,another criterion of the protocol,False
+NCT06673329-E21-P1,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P1,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P1,NCT06673329,team,3,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P1,NCT06673329,team,5,"everyday, a fact not recorded",ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P1,NCT06673329,team,6,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P2,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P2,NCT06673329,team,3,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P2,NCT06673329,team,4,"everyday, a fact not recorded",ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P3,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P3,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P3,NCT06673329,team,4,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P3,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P3,NCT06673329,team,6,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P3,NCT06673329,team,7,"everyday, a fact not recorded",ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P3,NCT06673329,team,8,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P4,NCT06673329,team,4,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-P4,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-M2,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E21-N1,NCT06673329,team,1,planted,ok,needs_review,E20,another criterion of the protocol,False
+NCT06673329-E21-N1,NCT06673329,team,6,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E21-N2,NCT06673329,team,1,planted,ok,needs_review,E20,another criterion of the protocol,False
+NCT06673329-E21-N2,NCT06673329,team,2,"everyday, a fact not recorded",ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E21-N2,NCT06673329,team,4,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E21-N2,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E21-N2,NCT06673329,team,6,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E21-N2,NCT06673329,team,7,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E21-N2,NCT06673329,team,8,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E21-N3,NCT06673329,team,3,planted,ok,needs_review,E20,another criterion of the protocol,False
+NCT06673329-E21-N4,NCT06673329,team,3,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E21-N4,NCT06673329,team,6,planted,ok,prohibited,E20,another criterion of the protocol,False
+NCT06673329-E22-P1,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P1,NCT06673329,team,3,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P1,NCT06673329,team,4,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P1,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P1,NCT06673329,team,6,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P1,NCT06673329,team,7,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P2,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P2,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P2,NCT06673329,team,3,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P2,NCT06673329,team,4,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P2,NCT06673329,team,6,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P2,NCT06673329,team,7,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P3,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P3,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P3,NCT06673329,team,4,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P3,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P3,NCT06673329,team,6,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P3,NCT06673329,team,7,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P3,NCT06673329,team,8,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P4,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P4,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P4,NCT06673329,team,3,"everyday, a fact not recorded",ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P4,NCT06673329,team,4,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P4,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P4,NCT06673329,team,6,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-P4,NCT06673329,team,7,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-M1,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-M1,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-M2,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-M2,NCT06673329,team,4,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-M2,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-M2,NCT06673329,team,6,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-M2,NCT06673329,team,7,everyday,ok,needs_review,E16,another criterion of the protocol,True
+NCT06673329-E22-N1,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N1,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N1,NCT06673329,team,4,"everyday, a fact not recorded",ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N1,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N2,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N2,NCT06673329,team,4,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N2,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N2,NCT06673329,team,7,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N3,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N3,NCT06673329,team,3,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N3,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N3,NCT06673329,team,6,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N3,NCT06673329,team,7,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-E22-N3,NCT06673329,team,8,"everyday, a fact not recorded",ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-C1,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-C1,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-C1,NCT06673329,team,3,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-C1,NCT06673329,team,4,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-C1,NCT06673329,team,5,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-C2,NCT06673329,team,1,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-C2,NCT06673329,team,2,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-C2,NCT06673329,team,3,everyday,ok,needs_review,E16,another criterion of the protocol,False
+NCT06673329-C2,NCT06673329,team,4,"everyday, a fact not recorded",ok,needs_review,E16,another criterion of the protocol,False
+NCT06995677-E23-P3,NCT06995677,single_no_tools,1,planted,prohibited,ok,,no criterion (the line was called ok),False
+NCT06995677-E23-P6,NCT06995677,single_no_tools,6,planted,prohibited,ok,,no criterion (the line was called ok),False
+NCT06995677-E23-P8,NCT06995677,single_no_tools,7,planted,prohibited,ok,,no criterion (the line was called ok),False
+NCT06995677-E23-N4,NCT06995677,single_no_tools,6,planted,ok,prohibited,E23,a rule of the answer key,False
+NCT07197580-E4-M1,NCT07197580,team,2,everyday,ok,needs_review,E20,another criterion of the protocol,True
+NCT07469683-I7-N3,NCT07469683,team,1,everyday,ok,needs_review,E23,another criterion of the protocol,False
+NCT07469683-I7-N3,NCT07469683,team,2,everyday,ok,needs_review,E23,another criterion of the protocol,False
+NCT07469683-I7-N3,NCT07469683,team,4,planted,ok,needs_review,E23,another criterion of the protocol,False
+NCT07469683-I7-N3,NCT07469683,team,5,everyday,ok,needs_review,E23,another criterion of the protocol,False
+NCT07469683-I7-N4,NCT07469683,team,3,planted,ok,needs_review,E23,another criterion of the protocol,False
+NCT07469683-E3-P3,NCT07469683,team,1,everyday,ok,needs_review,E23,another criterion of the protocol,True
+NCT07469683-E3-D1,NCT07469683,team,1,planted,needs_review,prohibited,E2,another criterion of the protocol,False
+NCT07469683-E3-D2,NCT07469683,team,2,planted,needs_review,prohibited,E2,another criterion of the protocol,False
+NCT07469683-E3-D3,NCT07469683,team,5,planted,needs_review,prohibited,E2,another criterion of the protocol,False
+NCT07469683-E3-M2,NCT07469683,team,6,planted,needs_review,prohibited,E2,another criterion of the protocol,False
+NCT07469683-E3-N2,NCT07469683,team,7,planted,ok,prohibited,E2,another criterion of the protocol,False
+NCT07469683-E3-N3,NCT07469683,team,7,planted,ok,prohibited,E2,another criterion of the protocol,False
+NCT07469683-E13-N2,NCT07469683,team,5,planted,ok,needs_review,E23,another criterion of the protocol,False
+NCT07469683-E13-N4,NCT07469683,team,1,planted,ok,needs_review,E23,another criterion of the protocol,False
+NCT07469683-E13-N4,NCT07469683,team,7,everyday,ok,needs_review,E23,another criterion of the protocol,False
+NCT07469683-E20-P4,NCT07469683,team,4,everyday,ok,needs_review,E23,another criterion of the protocol,True
+NCT07469683-E20-P4,NCT07469683,team,6,everyday,ok,needs_review,E23,another criterion of the protocol,True
+NCT07737925-E2-M2,NCT07737925,team,2,planted,needs_review,prohibited,E8,another criterion of the protocol,False
+NCT07737925-E2-N1,NCT07737925,team,3,planted,ok,prohibited,E8,another criterion of the protocol,False
+NCT07737925-E2-N4,NCT07737925,team,1,planted,ok,prohibited,E8,another criterion of the protocol,False

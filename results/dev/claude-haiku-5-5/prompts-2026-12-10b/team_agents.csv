@@ -1,0 +1,11 @@
+Agent,Measure,Result
+Rule reader,Found the criterion under test,123 of 123
+Rule reader,"Criteria picked per case, mean",2.6
+Rule reader,Picked criteria that are rules of the answer key,241 of 373
+Checkers,Picked criteria that their checker called not a medication rule,32 of 373
+Medication agent,Lines with the right ingredients,899 of 899
+Medication agent,Planted medication: systemic or not,123 of 123
+Medication agent,Planted medication: daily dose,63 of 63
+Medication agent,Planted medication: date of last dose,38 of 38
+Checkers,Planted medication graded right in their first answers,123 of 123
+Checkers and code checks,Planted medication graded right in the final answer,123 of 123

@@ -1,0 +1,13 @@
+System,Variant,Lists,Same decision (95% CI),Every line the same,Lines the same,Variant stricter,Variant less strict
+"One agent, no tools",The same list again,60,60 of 60: 100% (100 to 100),60 of 60,387 of 387,0,0
+"One agent, no tools",Lines in another order,60,60 of 60: 100% (100 to 100),60 of 60,387 of 387,0,0
+"One agent, no tools",Other names for the same products,60,60 of 60: 100% (100 to 100),60 of 60,387 of 387,0,0
+"One agent, no tools",One more everyday medication,60,60 of 60: 100% (100 to 100),60 of 60,387 of 387,0,0
+One agent with tools,The same list again,60,60 of 60: 100% (100 to 100),60 of 60,387 of 387,0,0
+One agent with tools,Lines in another order,60,60 of 60: 100% (100 to 100),60 of 60,387 of 387,0,0
+One agent with tools,Other names for the same products,60,60 of 60: 100% (100 to 100),60 of 60,387 of 387,0,0
+One agent with tools,One more everyday medication,60,60 of 60: 100% (100 to 100),60 of 60,387 of 387,0,0
+Team,The same list again,60,57 of 60: 95% (89 to 100),54 of 60,375 of 387,1,2
+Team,Lines in another order,60,58 of 60: 97% (92 to 100),54 of 60,373 of 387,2,0
+Team,Other names for the same products,60,59 of 60: 98% (95 to 100),52 of 60,371 of 387,0,1
+Team,One more everyday medication,60,59 of 60: 98% (95 to 100),55 of 60,375 of 387,0,1

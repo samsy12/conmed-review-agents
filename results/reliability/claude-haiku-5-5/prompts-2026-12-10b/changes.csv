@@ -1,0 +1,5 @@
+System,Decision for the original,Decision for the variant,The same list again,Lines in another order,Other names for the same products,One more everyday medication
+Team,clear,needs review,1,1,0,0
+Team,needs review,violation,0,1,0,0
+Team,violation,clear,1,0,0,0
+Team,violation,needs review,1,0,1,1
