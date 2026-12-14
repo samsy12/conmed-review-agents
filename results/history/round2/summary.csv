@@ -1,0 +1,5 @@
+System,Cases,Right decision (95% CI),Every line right,Unsafe clears,Wrong exclusions,Other medications flagged per case,Model calls per case,Lookups per case,Tokens per case,"Seconds per case, median"
+"One agent, no tools",143,100% (100 to 100),143 of 143,0 of 70,0 of 92,0.00,1.0,0.0,"5,130",3.8
+One agent with tools,143,100% (100 to 100),143 of 143,0 of 70,0 of 92,0.00,1.6,1.8,"9,203",5.2
+Team,143,100% (100 to 100),143 of 143,0 of 70,0 of 92,0.00,7.4,8.7,"33,012",15.6
+Team without the code checks,143,100% (100 to 100),143 of 143,0 of 70,0 of 92,0.00,7.4,8.7,"33,012",15.6

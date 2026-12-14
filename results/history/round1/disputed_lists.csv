@@ -1,0 +1,3 @@
+Case,Rule under test,Kind of case,Answer key,Every system
+NCT05287945-I7-N2,NCT05287945-I7: G-CSF within 21 days; erythropoietin permitted,Near miss (allowed),clear,needs review
+NCT05287945-I7-P1,NCT05287945-I7: G-CSF within 21 days; erythropoietin permitted,Prohibited medication,violation,needs review

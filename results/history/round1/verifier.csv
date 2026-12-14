@@ -1,0 +1,9 @@
+,Alerts,Wrong alerts (the medication is not prohibited),Right alerts
+Checked by the gate on the merged answer,47,0,47
+- passed every check,35,0,35
+- sent to a person,12,0,12
+  - Quote is not the criterion's words,6,0,6
+"  - Drug not looked up, and not named by the criterion",6,0,6
+  - FDA's table does not list the drug that way,0,0,0
+  - Quote says systemic; product is not,0,0,0
+  - Stated number differs from the computed one,0,0,0
