@@ -1,0 +1,45 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements-dev.txt
+      - name: Unit tests (with the real LangGraph)
+        run: pytest
+      - name: The committed data is what the scripts build
+        run: |
+          python scripts/build_knowledge.py
+          python scripts/build_rules.py
+          python -m conmed.run cases --set dev
+          python -m conmed.run cases --set test
+          python -m conmed.constructed build
+          python -m conmed.run cases --set constructed
+          python -m conmed.reliability build
+          git diff --exit-code -- conmed/knowledge/catalog.json data/rules/curated_rules.json data/dev/cases.jsonl data/test/cases.jsonl data/constructed/rules.json data/constructed/trials.jsonl data/constructed/cases.jsonl data/reliability/cases.jsonl docs/constructed_rules.md
+      - name: Dry run of the whole pipeline (scripted model, LangGraph team)
+        run: |
+          python -m conmed.run all --scripted --data-dir dryrun/data --engine langgraph
+          python -m conmed.evaluate --data-dir dryrun/data --outdir dryrun/results
+      - name: Human review, pause and resume
+        run: python -m conmed.review_demo --scripted --answers 1=prohibited
+      - name: Rescore the committed runs (the tables must come out the same)
+        run: |
+          python -m conmed.evaluate --rescore
+          git diff --exit-code -- 'results/**/*.csv'
+      - name: Upload the dry-run report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dry-run-report
+          path: dryrun/results
