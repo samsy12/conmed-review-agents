@@ -1,4 +1,5 @@
 # conmed-review-agents
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25256341.svg)](https://doi.org/10.5281/zenodo.25256341)
 
 Tool-using LLM agents that check a clinical-trial participant's medication list against the trial's eligibility
 criteria, and a study of whether a team of agents does that better than one agent. On a held-out test set it did
