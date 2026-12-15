@@ -457,7 +457,8 @@ reading, by the same AI assistant that drafted the answer key, and it is stated 
 **Nothing a review depends on was changed after the run.** The prompts, the agents, the code checks, the tools, the
 rule specs, the lists and the drug reference are byte for byte what the test run used (the hash in
 `tests/test_run_safety.py` still holds). Package version `2026-12-12.1` adds `conmed/posthoc.py`, its tests, the
-stored reviews and results, and the write-up. Version `2026-12-12.2` adds only the citation file (`CITATION.cff`).
+stored reviews and results, and the write-up. Version `2026-12-12.2` adds only the citation file (`CITATION.cff`)
+and `pytest.ini`, which lets a bare `pytest` command find the package.
 
 **The test set is spent.** Its lists and their results have now been read. Any change to a prompt, an agent or a
 code check from here on would be fitted to them, so it has to be tested on trials that neither set contains.
